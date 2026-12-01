@@ -112,12 +112,12 @@
      "claude-sonnet-5-5": 19.0718
     },
     "2026-12-01": {
-     "claude-sonnet-5-5": 19.7932
+     "claude-sonnet-5-5": 20.0637
     }
    },
    "unpriced_tokens": {
-    "accounts/fireworks/models/glm-5p3": 18384398,
-    "gemini/gemini-pro-latest": 185012
+    "gemini/gemini-pro-latest": 13423656,
+    "accounts/fireworks/models/glm-5p3": 18384398
    },
    "top_sessions": [
     [
@@ -255,7 +255,7 @@
    }
   }
  },
- "generated": "2026-12-01 17:17",
+ "generated": "2026-12-01 17:32",
  "jobs": [],
  "top_runs": []
 }
