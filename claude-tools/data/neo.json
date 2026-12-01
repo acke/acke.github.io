@@ -116,7 +116,8 @@
     }
    },
    "unpriced_tokens": {
-    "accounts/fireworks/models/glm-5p3": 18384398
+    "accounts/fireworks/models/glm-5p3": 18384398,
+    "gemini/gemini-pro-latest": 185012
    },
    "top_sessions": [
     [
@@ -254,7 +255,7 @@
    }
   }
  },
- "generated": "2026-12-01 17:02",
+ "generated": "2026-12-01 17:17",
  "jobs": [],
  "top_runs": []
 }
