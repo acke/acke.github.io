@@ -8,11 +8,8 @@
   "enterprise_actor_id": null,
   "estimated": {
    "days": {
-    "2026-11-02": {
-     "claude-opus-5-5": 9.3943
-    },
     "2026-11-03": {
-     "claude-opus-5-5": 1.9935
+     "claude-opus-5-5": 1.6648
     },
     "2026-11-04": {
      "claude-opus-5-5": 3.4963,
@@ -115,7 +112,10 @@
      "claude-sonnet-5-5": 25.3861
     },
     "2026-12-02": {
-     "claude-sonnet-5-5": 18.0133
+     "claude-sonnet-5-5": 18.3844
+    },
+    "2026-12-03": {
+     "claude-sonnet-5-5": 1.9871
     }
    },
    "unpriced_tokens": {
@@ -264,7 +264,7 @@
    }
   }
  },
- "generated": "2026-12-02 16:45",
+ "generated": "2026-12-03 09:11",
  "jobs": [],
  "top_runs": []
 }
