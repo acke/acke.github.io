@@ -150,7 +150,8 @@
      "claude-haiku-5-5": 0.0264
     },
     "2026-12-04": {
-     "claude-opus-5-5": 1.2321,
+     "claude-opus-5-5": 2.9424,
+     "claude-haiku-5-5": 0.0467,
      "claude-sonnet-5-5": 2.9258
     }
    },
@@ -187,6 +188,11 @@
      "knuts-ways-of-working"
     ],
     [
+     1.71,
+     "2026-12-04",
+     "knuts-ways-of-working"
+    ],
+    [
      1.57,
      "2026-11-15",
      "home"
@@ -200,11 +206,6 @@
      1.43,
      "2026-10-13",
      "pr-review"
-    ],
-    [
-     1.38,
-     "2026-11-20",
-     "knuts-ways-of-working"
     ]
    ],
    "skills": {
@@ -319,7 +320,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-04 14:00",
+ "generated": "2026-12-04 14:15",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -414,7 +415,7 @@
    "cache_creation_30d": 2384198,
    "errors_7d": 9,
    "last_run_at": "2026-12-04 06:14:30",
-   "last_run_ago": "7h ago",
+   "last_run_ago": "8h ago",
    "last_run_exit": 1,
    "in_progress": false,
    "daily_cost": {
@@ -518,7 +519,7 @@
    "cache_creation_30d": 3993794,
    "errors_7d": 14,
    "last_run_at": "2026-12-04 12:00:04",
-   "last_run_ago": "1h ago",
+   "last_run_ago": "2h ago",
    "last_run_exit": 1,
    "in_progress": false,
    "daily_cost": {
@@ -558,7 +559,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 5,
    "last_run_at": "2026-12-04 09:12:11",
-   "last_run_ago": "4h ago",
+   "last_run_ago": "5h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -610,25 +611,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :00",
    "emits_usage": true,
-   "total_runs": 1321,
+   "total_runs": 1322,
    "runs_24h": 24,
-   "runs_7d": 167,
+   "runs_7d": 168,
    "runs_30d": 637,
-   "cost_7d": 2.22660533,
-   "cost_30d": 17.70617147,
-   "cost_all": 246.91667712,
-   "avg_cost_per_run": 0.186916485329296,
-   "input_tokens_30d": 17040,
-   "output_tokens_30d": 5249153,
-   "cache_read_30d": 617043766,
-   "cache_creation_30d": 28971874,
+   "cost_7d": 2.28889727,
+   "cost_30d": 17.73712736,
+   "cost_all": 246.97896906,
+   "avg_cost_per_run": 0.1868222156278366,
+   "input_tokens_30d": 17050,
+   "output_tokens_30d": 5255586,
+   "cache_read_30d": 617665101,
+   "cache_creation_30d": 29001377,
    "errors_7d": 109,
-   "last_run_at": "2026-12-04 13:00:05",
-   "last_run_ago": "59m ago",
-   "last_run_exit": 1,
+   "last_run_at": "2026-12-04 14:00:05",
+   "last_run_ago": "15m ago",
+   "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-11-20": 0.35657227,
+    "2026-11-20": 0.33370808,
     "2026-11-21": 0.6281865499999999,
     "2026-11-22": 0.69762762,
     "2026-11-23": 0.6362714599999999,
@@ -642,7 +643,7 @@
     "2026-12-01": 0.0,
     "2026-12-02": 0.0,
     "2026-12-03": 0.0,
-    "2026-12-04": 0.0
+    "2026-12-04": 0.062291940000000004
    }
   },
   {
@@ -650,22 +651,22 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :05",
    "emits_usage": true,
-   "total_runs": 1409,
+   "total_runs": 1410,
    "runs_24h": 24,
    "runs_7d": 168,
-   "runs_30d": 695,
-   "cost_7d": 16.1737656,
-   "cost_30d": 142.73815673000001,
-   "cost_all": 259.05023743,
-   "avg_cost_per_run": 0.18385396552874378,
-   "input_tokens_30d": 5172,
-   "output_tokens_30d": 435011,
-   "cache_read_30d": 91600344,
-   "cache_creation_30d": 14498380,
+   "runs_30d": 696,
+   "cost_7d": 17.739372,
+   "cost_30d": 144.44850753,
+   "cost_all": 260.76058823,
+   "avg_cost_per_run": 0.18493658739716312,
+   "input_tokens_30d": 5216,
+   "output_tokens_30d": 446620,
+   "cache_read_30d": 93672038,
+   "cache_creation_30d": 14631337,
    "errors_7d": 109,
-   "last_run_at": "2026-12-04 13:05:00",
-   "last_run_ago": "55m ago",
-   "last_run_exit": 1,
+   "last_run_at": "2026-12-04 14:05:05",
+   "last_run_ago": "10m ago",
+   "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
     "2026-11-20": 3.7089192,
@@ -682,7 +683,7 @@
     "2026-12-01": 0.0,
     "2026-12-02": 0.0,
     "2026-12-03": 0.0,
-    "2026-12-04": 0.0
+    "2026-12-04": 1.7103508
    }
   }
  ],
