@@ -15,15 +15,10 @@
     "2026-11-02": {
      "claude-sonnet-5-5": 0.4102
     },
-    "2026-11-03": {
-     "claude-sonnet-5-5": 0.476,
-     "claude-haiku-5-5": 0.1263,
-     "claude-opus-5-5": 1.6228
-    },
     "2026-11-04": {
-     "claude-sonnet-5-5": 2.3486,
-     "claude-haiku-5-5": 0.3069,
-     "claude-opus-5-5": 3.7637
+     "claude-sonnet-5-5": 0.4462,
+     "claude-haiku-5-5": 0.1466,
+     "claude-opus-5-5": 2.0626
     },
     "2026-11-05": {
      "claude-sonnet-5-5": 2.3038,
@@ -156,7 +151,7 @@
     },
     "2026-12-04": {
      "claude-opus-5-5": 1.2321,
-     "claude-sonnet-5-5": 0.5847
+     "claude-sonnet-5-5": 2.4504
     }
    },
    "unpriced_tokens": {},
@@ -177,6 +172,11 @@
      "talva-platform"
     ],
     [
+     3.68,
+     "2026-12-04",
+     "repos"
+    ],
+    [
      2.5,
      "2026-11-24",
      "workstation-setup"
@@ -185,11 +185,6 @@
      1.98,
      "2026-11-25",
      "knuts-ways-of-working"
-    ],
-    [
-     1.82,
-     "2026-12-04",
-     "repos"
     ],
     [
      1.57,
@@ -215,8 +210,8 @@
    "skills": {
     "reflect": {
      "2026-11-04": [
-      6,
-      0.0687
+      2,
+      0.0164
      ],
      "2026-11-05": [
       1,
@@ -324,7 +319,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-04 13:29",
+ "generated": "2026-12-04 13:44",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -345,7 +340,7 @@
    "cache_creation_30d": 1835350,
    "errors_7d": 5,
    "last_run_at": "2026-12-04 09:30:35",
-   "last_run_ago": "3h ago",
+   "last_run_ago": "4h ago",
    "last_run_exit": 1,
    "in_progress": false,
    "daily_cost": {
@@ -629,7 +624,7 @@
    "cache_creation_30d": 28971874,
    "errors_7d": 109,
    "last_run_at": "2026-12-04 13:00:05",
-   "last_run_ago": "29m ago",
+   "last_run_ago": "44m ago",
    "last_run_exit": 1,
    "in_progress": false,
    "daily_cost": {
@@ -669,7 +664,7 @@
    "cache_creation_30d": 14498380,
    "errors_7d": 109,
    "last_run_at": "2026-12-04 13:05:00",
-   "last_run_ago": "24m ago",
+   "last_run_ago": "39m ago",
    "last_run_exit": 1,
    "in_progress": false,
    "daily_cost": {
