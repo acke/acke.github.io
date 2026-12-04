@@ -149,9 +149,9 @@
      "claude-haiku-5-5": 0.0264
     },
     "2026-12-04": {
-     "claude-haiku-5-5": 0.2505,
+     "claude-haiku-5-5": 0.2775,
      "claude-sonnet-5-5": 3.2709,
-     "claude-opus-5-5": 4.7744
+     "claude-opus-5-5": 5.2717
     }
    },
    "unpriced_tokens": {},
@@ -323,7 +323,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-04 20:46",
+ "generated": "2026-12-04 21:18",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -383,7 +383,7 @@
    "cache_creation_30d": 814962,
    "errors_7d": 5,
    "last_run_at": "2026-12-04 07:17:20",
-   "last_run_ago": "13h ago",
+   "last_run_ago": "14h ago",
    "last_run_exit": 1,
    "in_progress": false,
    "daily_cost": {
@@ -496,7 +496,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-11-02 20:56:00",
-   "last_run_ago": "31d ago",
+   "last_run_ago": "32d ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {}
@@ -520,7 +520,7 @@
    "cache_creation_30d": 4014752,
    "errors_7d": 14,
    "last_run_at": "2026-12-04 18:02:34",
-   "last_run_ago": "2h ago",
+   "last_run_ago": "3h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -559,7 +559,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 5,
    "last_run_at": "2026-12-04 09:12:11",
-   "last_run_ago": "11h ago",
+   "last_run_ago": "12h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -611,25 +611,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :00",
    "emits_usage": true,
-   "total_runs": 1328,
+   "total_runs": 1329,
    "runs_24h": 24,
    "runs_7d": 168,
-   "runs_30d": 640,
-   "cost_7d": 2.5111890100000003,
-   "cost_30d": 18.04467002,
-   "cost_all": 247.38192713,
-   "avg_cost_per_run": 0.18628157163403616,
-   "input_tokens_30d": 17086,
-   "output_tokens_30d": 5278188,
-   "cache_read_30d": 620397455,
-   "cache_creation_30d": 29220309,
+   "runs_30d": 641,
+   "cost_7d": 2.50090883,
+   "cost_30d": 18.07166799,
+   "cost_all": 247.4089251,
+   "avg_cost_per_run": 0.18616171941309256,
+   "input_tokens_30d": 17108,
+   "output_tokens_30d": 5284979,
+   "cache_read_30d": 621155122,
+   "cache_creation_30d": 29300427,
    "errors_7d": 109,
-   "last_run_at": "2026-12-04 20:00:05",
-   "last_run_ago": "46m ago",
+   "last_run_at": "2026-12-04 21:06:21",
+   "last_run_ago": "12m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-11-20": 0.09510648,
+    "2026-11-20": 0.07268901,
     "2026-11-21": 0.6281865499999999,
     "2026-11-22": 0.69762762,
     "2026-11-23": 0.6362714599999999,
@@ -643,7 +643,7 @@
     "2026-12-01": 0.0,
     "2026-12-02": 0.0,
     "2026-12-03": 0.0,
-    "2026-12-04": 0.4652500100000001
+    "2026-12-04": 0.4922479800000001
    }
   },
   {
@@ -651,25 +651,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :05",
    "emits_usage": true,
-   "total_runs": 1416,
+   "total_runs": 1417,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 695,
-   "cost_7d": 18.6612988,
-   "cost_30d": 145.04376333,
-   "cost_all": 262.59256343,
-   "avg_cost_per_run": 0.18544672558615818,
+   "cost_7d": 18.6690782,
+   "cost_30d": 145.42384193,
+   "cost_all": 263.08986863,
+   "avg_cost_per_run": 0.18566680919548342,
    "input_tokens_30d": 5210,
-   "output_tokens_30d": 445842,
-   "cache_read_30d": 93794917,
-   "cache_creation_30d": 14704620,
+   "output_tokens_30d": 445772,
+   "cache_read_30d": 93799790,
+   "cache_creation_30d": 14752183,
    "errors_7d": 109,
-   "last_run_at": "2026-12-04 20:05:05",
-   "last_run_ago": "41m ago",
+   "last_run_at": "2026-12-04 21:06:21",
+   "last_run_ago": "12m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-11-20": 1.2461056,
+    "2026-11-20": 0.8101688,
     "2026-11-21": 9.297111000000001,
     "2026-11-22": 5.112153000000001,
     "2026-11-23": 4.1792194,
@@ -683,7 +683,7 @@
     "2026-12-01": 0.0,
     "2026-12-02": 0.0,
     "2026-12-03": 0.0,
-    "2026-12-04": 3.542326
+    "2026-12-04": 4.0396312000000005
    }
   }
  ],
