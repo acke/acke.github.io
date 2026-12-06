@@ -151,8 +151,8 @@
     },
     "2026-12-06": {
      "claude-sonnet-5-5": 3.4444,
-     "claude-haiku-5-5": 0.569,
-     "claude-opus-5-5": 8.9291
+     "claude-haiku-5-5": 0.5856,
+     "claude-opus-5-5": 9.0816
     }
    },
    "unpriced_tokens": {},
@@ -324,7 +324,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-06 19:53",
+ "generated": "2026-12-06 20:08",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -419,7 +419,7 @@
    "cache_creation_30d": 2507206,
    "errors_7d": 9,
    "last_run_at": "2026-12-06 18:05:05",
-   "last_run_ago": "1h ago",
+   "last_run_ago": "2h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -521,7 +521,7 @@
    "cache_creation_30d": 4131463,
    "errors_7d": 15,
    "last_run_at": "2026-12-06 18:00:05",
-   "last_run_ago": "1h ago",
+   "last_run_ago": "2h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -560,7 +560,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 4,
    "last_run_at": "2026-12-06 09:00:00",
-   "last_run_ago": "10h ago",
+   "last_run_ago": "11h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -599,7 +599,7 @@
    "cache_creation_30d": 450502,
    "errors_7d": 0,
    "last_run_at": "2026-12-06 18:00:05",
-   "last_run_ago": "1h ago",
+   "last_run_ago": "2h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -612,25 +612,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :00",
    "emits_usage": true,
-   "total_runs": 1375,
+   "total_runs": 1376,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 659,
-   "cost_7d": 2.15604809,
-   "cost_30d": 18.56806374,
-   "cost_all": 248.86802501,
-   "avg_cost_per_run": 0.18099492728,
-   "input_tokens_30d": 17240,
-   "output_tokens_30d": 5331316,
-   "cache_read_30d": 630349107,
-   "cache_creation_30d": 29878585,
+   "cost_7d": 2.1037481600000003,
+   "cost_30d": 18.552663420000002,
+   "cost_all": 248.88471285,
+   "avg_cost_per_run": 0.180875518059593,
+   "input_tokens_30d": 17220,
+   "output_tokens_30d": 5324090,
+   "cache_read_30d": 629632315,
+   "cache_creation_30d": 29855498,
    "errors_7d": 110,
-   "last_run_at": "2026-12-06 19:00:03",
-   "last_run_ago": "53m ago",
+   "last_run_at": "2026-12-06 20:00:05",
+   "last_run_ago": "8m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-11-22": 0.12102225000000001,
+    "2026-11-22": 0.06850216,
     "2026-11-23": 0.6362714599999999,
     "2026-11-24": 0.65285573,
     "2026-11-25": 0.89893353,
@@ -644,7 +644,7 @@
     "2026-12-03": 0.0,
     "2026-12-04": 0.6020366900000002,
     "2026-12-05": 0.7167039900000002,
-    "2026-12-06": 0.6326072100000002
+    "2026-12-06": 0.6492950500000002
    }
   },
   {
@@ -652,25 +652,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :05",
    "emits_usage": true,
-   "total_runs": 1463,
+   "total_runs": 1464,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 700,
-   "cost_7d": 20.553729515,
-   "cost_30d": 149.585608445,
-   "cost_all": 277.654026945,
-   "avg_cost_per_run": 0.189784023885851,
+   "cost_7d": 20.270142715,
+   "cost_30d": 149.616489245,
+   "cost_all": 277.806567745,
+   "avg_cost_per_run": 0.18975858452527322,
    "input_tokens_30d": 5246,
-   "output_tokens_30d": 456578,
-   "cache_read_30d": 97207034,
-   "cache_creation_30d": 15182772,
+   "output_tokens_30d": 456500,
+   "cache_read_30d": 97259758,
+   "cache_creation_30d": 15185509,
    "errors_7d": 109,
-   "last_run_at": "2026-12-06 19:05:05",
-   "last_run_ago": "48m ago",
+   "last_run_at": "2026-12-06 20:05:05",
+   "last_run_ago": "3m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-11-22": 0.5709666,
+    "2026-11-22": 0.43148440000000005,
     "2026-11-23": 4.1792194,
     "2026-11-24": 5.438921799999999,
     "2026-11-25": 9.816822414999999,
@@ -684,7 +684,7 @@
     "2026-12-03": 0.0,
     "2026-12-04": 4.3413516,
     "2026-12-05": 7.402697,
-    "2026-12-06": 6.8597409150000015
+    "2026-12-06": 7.012281715000001
    }
   }
  ],
