@@ -118,7 +118,7 @@
     },
     "2026-12-08": {
      "claude-sonnet-5-5": 24.2727,
-     "claude-opus-5-5": 10.2302
+     "claude-opus-5-5": 15.6979
     }
    },
    "unpriced_tokens": {
@@ -151,6 +151,12 @@
      "RC enabled for new sessions"
     ],
     [
+     15.7,
+     "2026-12-08",
+     "home",
+     "Review database and feedback loop"
+    ],
+    [
      13.28,
      "2026-11-13",
      "home",
@@ -167,12 +173,6 @@
      "2026-11-10",
      "home",
      "Neolink and AI guardrails"
-    ],
-    [
-     10.23,
-     "2026-12-08",
-     "home",
-     "Review database and feedback loop"
     ],
     [
      10.22,
@@ -271,7 +271,7 @@
    }
   }
  },
- "generated": "2026-12-08 17:55",
+ "generated": "2026-12-08 18:10",
  "jobs": [],
  "top_runs": []
 }
