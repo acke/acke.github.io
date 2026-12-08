@@ -118,7 +118,7 @@
     },
     "2026-12-08": {
      "claude-sonnet-5-5": 24.2727,
-     "claude-opus-5-5": 5.8389
+     "claude-opus-5-5": 10.2302
     }
    },
    "unpriced_tokens": {
@@ -169,6 +169,12 @@
      "Neolink and AI guardrails"
     ],
     [
+     10.23,
+     "2026-12-08",
+     "home",
+     "Review database and feedback loop"
+    ],
+    [
      10.22,
      "2026-11-20",
      "home",
@@ -179,12 +185,6 @@
      "2026-11-19",
      "home",
      "AI-reviewed auto-merge commit categories"
-    ],
-    [
-     9.76,
-     "2026-11-20",
-     "repos",
-     "AI review eval pilot"
     ]
    ],
    "skills": {
@@ -271,7 +271,7 @@
    }
   }
  },
- "generated": "2026-12-08 17:39",
+ "generated": "2026-12-08 17:55",
  "jobs": [],
  "top_runs": []
 }
