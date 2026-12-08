@@ -118,7 +118,7 @@
     },
     "2026-12-08": {
      "claude-sonnet-5-5": 24.2727,
-     "claude-opus-5-5": 17.0135
+     "claude-opus-5-5": 18.4093
     }
    },
    "unpriced_tokens": {
@@ -145,16 +145,16 @@
      "Compromised Google Password Manager passwords"
     ],
     [
+     18.41,
+     "2026-12-08",
+     "home",
+     "Review database and feedback loop"
+    ],
+    [
      17.63,
      "2026-11-10",
      "home",
      "RC enabled for new sessions"
-    ],
-    [
-     17.01,
-     "2026-12-08",
-     "home",
-     "Review database and feedback loop"
     ],
     [
      13.28,
@@ -271,7 +271,7 @@
    }
   }
  },
- "generated": "2026-12-08 18:25",
+ "generated": "2026-12-08 18:40",
  "jobs": [],
  "top_runs": []
 }
