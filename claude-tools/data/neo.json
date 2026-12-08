@@ -118,7 +118,7 @@
     },
     "2026-12-08": {
      "claude-sonnet-5-5": 24.2727,
-     "claude-opus-5-5": 30.1949
+     "claude-opus-5-5": 32.9767
     }
    },
    "unpriced_tokens": {
@@ -139,7 +139,7 @@
      "Nights watch SWF CLI"
     ],
     [
-     30.19,
+     32.98,
      "2026-12-08",
      "home",
      "Review database and feedback loop"
@@ -271,7 +271,7 @@
    }
   }
  },
- "generated": "2026-12-08 20:18",
+ "generated": "2026-12-08 20:34",
  "jobs": [],
  "top_runs": []
 }
