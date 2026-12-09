@@ -121,7 +121,7 @@
      "claude-opus-5-5": 36.7011
     },
     "2026-12-09": {
-     "claude-sonnet-5-5": 13.8705,
+     "claude-sonnet-5-5": 17.3168,
      "claude-opus-5-5": 3.6078
     }
    },
@@ -173,6 +173,12 @@
      "Neo4j Malm\u00f6 restaurant picker skill"
     ],
     [
+     11.37,
+     "2026-12-09",
+     "neo4j-swf",
+     "Neo4j-review-kit in neo SWF"
+    ],
+    [
      10.26,
      "2026-11-10",
      "home",
@@ -183,12 +189,6 @@
      "2026-11-20",
      "home",
      "Removed agentk and skills entries"
-    ],
-    [
-     9.77,
-     "2026-11-19",
-     "home",
-     "AI-reviewed auto-merge commit categories"
     ]
    ],
    "skills": {
@@ -275,7 +275,7 @@
    }
   }
  },
- "generated": "2026-12-09 18:02",
+ "generated": "2026-12-09 18:17",
  "jobs": [],
  "top_runs": []
 }
