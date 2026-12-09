@@ -12,7 +12,7 @@
      "claude-opus-5-5": 0.5462
     },
     "2026-11-09": {
-     "claude-sonnet-5-5": 3.7793,
+     "claude-sonnet-5-5": 2.8318,
      "claude-opus-5-5": 7.4715
     },
     "2026-11-10": {
@@ -121,7 +121,7 @@
      "claude-opus-5-5": 36.7011
     },
     "2026-12-09": {
-     "claude-sonnet-5-5": 17.3168,
+     "claude-sonnet-5-5": 17.5445,
      "claude-opus-5-5": 3.6078
     }
    },
@@ -173,7 +173,7 @@
      "Neo4j Malm\u00f6 restaurant picker skill"
     ],
     [
-     11.37,
+     11.59,
      "2026-12-09",
      "neo4j-swf",
      "Neo4j-review-kit in neo SWF"
@@ -275,7 +275,7 @@
    }
   }
  },
- "generated": "2026-12-09 18:17",
+ "generated": "2026-12-09 18:32",
  "jobs": [],
  "top_runs": []
 }
