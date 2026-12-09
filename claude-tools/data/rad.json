@@ -150,7 +150,7 @@
      "claude-opus-5-5": 8.5385
     },
     "2026-12-09": {
-     "claude-sonnet-5-5": 3.3635,
+     "claude-sonnet-5-5": 3.9192,
      "claude-haiku-5-5": 0.3386,
      "claude-opus-5-5": 2.8172
     }
@@ -324,7 +324,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-09 11:30",
+ "generated": "2026-12-09 11:45",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -345,7 +345,7 @@
    "cache_creation_30d": 1954878,
    "errors_7d": 2,
    "last_run_at": "2026-12-09 09:40:41",
-   "last_run_ago": "1h ago",
+   "last_run_ago": "2h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -459,7 +459,7 @@
    "cache_creation_30d": 2501342,
    "errors_7d": 4,
    "last_run_at": "2026-12-09 06:35:05",
-   "last_run_ago": "4h ago",
+   "last_run_ago": "5h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -629,7 +629,7 @@
    "cache_creation_30d": 31875722,
    "errors_7d": 51,
    "last_run_at": "2026-12-09 11:00:05",
-   "last_run_ago": "30m ago",
+   "last_run_ago": "45m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -669,7 +669,7 @@
    "cache_creation_30d": 16232064,
    "errors_7d": 50,
    "last_run_at": "2026-12-09 11:05:05",
-   "last_run_ago": "25m ago",
+   "last_run_ago": "40m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
