@@ -8,16 +8,11 @@
   "enterprise_actor_id": null,
   "estimated": {
    "days": {
-    "2026-11-07": {
-     "claude-opus-5-5": 0.5462
-    },
     "2026-11-09": {
-     "claude-sonnet-5-5": 2.8318,
-     "claude-opus-5-5": 7.4715
+     "claude-sonnet-5-5": 0.9385
     },
     "2026-11-10": {
-     "claude-sonnet-5-5": 38.5257,
-     "claude-opus-5-5": 12.9304
+     "claude-sonnet-5-5": 37.6422
     },
     "2026-11-11": {
      "claude-sonnet-5-5": 27.9907
@@ -158,12 +153,6 @@
      "Compromised Google Password Manager passwords"
     ],
     [
-     17.63,
-     "2026-11-10",
-     "home",
-     "RC enabled for new sessions"
-    ],
-    [
      13.97,
      "2026-12-10",
      "neo4j-swf",
@@ -192,6 +181,12 @@
      "2026-11-20",
      "home",
      "Removed agentk and skills entries"
+    ],
+    [
+     9.77,
+     "2026-11-19",
+     "home",
+     "AI-reviewed auto-merge commit categories"
     ]
    ],
    "skills": {
@@ -278,7 +273,7 @@
    }
   }
  },
- "generated": "2026-12-10 15:43",
+ "generated": "2026-12-10 15:58",
  "jobs": [],
  "top_runs": []
 }
