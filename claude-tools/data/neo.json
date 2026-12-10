@@ -125,7 +125,7 @@
      "claude-opus-5-5": 3.6078
     },
     "2026-12-10": {
-     "claude-sonnet-5-5": 4.0996
+     "claude-sonnet-5-5": 5.1114
     }
    },
    "unpriced_tokens": {
@@ -164,7 +164,7 @@
      "RC enabled for new sessions"
     ],
     [
-     13.87,
+     13.97,
      "2026-12-10",
      "neo4j-swf",
      "Neo4j-review-kit in neo SWF"
@@ -278,7 +278,7 @@
    }
   }
  },
- "generated": "2026-12-10 11:55",
+ "generated": "2026-12-10 12:10",
  "jobs": [],
  "top_runs": []
 }
