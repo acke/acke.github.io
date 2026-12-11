@@ -8,11 +8,8 @@
   "enterprise_actor_id": null,
   "estimated": {
    "days": {
-    "2026-11-09": {
-     "claude-sonnet-5-5": 0.9385
-    },
     "2026-11-10": {
-     "claude-sonnet-5-5": 37.6422
+     "claude-sonnet-5-5": 12.262
     },
     "2026-11-11": {
      "claude-sonnet-5-5": 27.9907
@@ -123,7 +120,7 @@
      "claude-sonnet-5-5": 9.5768
     },
     "2026-12-11": {
-     "claude-sonnet-5-5": 2.5579
+     "claude-sonnet-5-5": 3.1038
     }
    },
    "unpriced_tokens": {
@@ -168,18 +165,6 @@
      "Neo orchestrator in Hermes AI"
     ],
     [
-     13.19,
-     "2026-11-10",
-     "home",
-     "Neo4j Malm\u00f6 restaurant picker skill"
-    ],
-    [
-     10.26,
-     "2026-11-10",
-     "home",
-     "Neolink and AI guardrails"
-    ],
-    [
      10.22,
      "2026-11-20",
      "home",
@@ -190,6 +175,18 @@
      "2026-11-19",
      "home",
      "AI-reviewed auto-merge commit categories"
+    ],
+    [
+     9.76,
+     "2026-11-20",
+     "repos",
+     "AI review eval pilot"
+    ],
+    [
+     8.07,
+     "2026-11-28",
+     "neo4j-cli",
+     "AI review evaluation raw data"
     ]
    ],
    "skills": {
@@ -238,18 +235,6 @@
       1,
       0.0489
      ]
-    },
-    "writing-great-skills": {
-     "2026-11-10": [
-      1,
-      0.0714
-     ]
-    },
-    "malmo-lunch:lunch": {
-     "2026-11-10": [
-      2,
-      0.1539
-     ]
     }
    }
   },
@@ -276,7 +261,7 @@
    }
   }
  },
- "generated": "2026-12-11 10:10",
+ "generated": "2026-12-11 10:26",
  "jobs": [],
  "top_runs": []
 }
