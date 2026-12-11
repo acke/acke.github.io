@@ -120,7 +120,7 @@
      "claude-sonnet-5-5": 9.5768
     },
     "2026-12-11": {
-     "claude-sonnet-5-5": 17.2304
+     "claude-sonnet-5-5": 18.1749
     }
    },
    "unpriced_tokens": {
@@ -147,16 +147,16 @@
      "Review database and feedback loop"
     ],
     [
+     26.25,
+     "2026-12-11",
+     "neo4j-swf",
+     "Neo4j-review-kit in neo SWF"
+    ],
+    [
      25.82,
      "2026-11-26",
      "neo4j-cli",
      "Compromised Google Password Manager passwords"
-    ],
-    [
-     25.3,
-     "2026-12-11",
-     "neo4j-swf",
-     "Neo4j-review-kit in neo SWF"
     ],
     [
      13.28,
@@ -261,7 +261,7 @@
    }
   }
  },
- "generated": "2026-12-11 14:14",
+ "generated": "2026-12-11 14:29",
  "jobs": [],
  "top_runs": []
 }
