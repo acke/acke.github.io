@@ -120,7 +120,7 @@
      "claude-sonnet-5-5": 9.5768
     },
     "2026-12-11": {
-     "claude-sonnet-5-5": 18.1749
+     "claude-sonnet-5-5": 20.0307
     }
    },
    "unpriced_tokens": {
@@ -147,7 +147,7 @@
      "Review database and feedback loop"
     ],
     [
-     26.25,
+     26.34,
      "2026-12-11",
      "neo4j-swf",
      "Neo4j-review-kit in neo SWF"
@@ -261,7 +261,7 @@
    }
   }
  },
- "generated": "2026-12-11 14:29",
+ "generated": "2026-12-11 14:44",
  "jobs": [],
  "top_runs": []
 }
