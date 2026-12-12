@@ -152,8 +152,8 @@
      "claude-opus-5-5": 6.1043
     },
     "2026-12-12": {
-     "claude-haiku-5-5": 0.0949,
-     "claude-opus-5-5": 0.7689
+     "claude-haiku-5-5": 0.1206,
+     "claude-opus-5-5": 1.2236
     }
    },
    "unpriced_tokens": {},
@@ -329,7 +329,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-12 02:59",
+ "generated": "2026-12-12 03:15",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -389,7 +389,7 @@
    "cache_creation_30d": 940718,
    "errors_7d": 0,
    "last_run_at": "2026-12-11 07:15:05",
-   "last_run_ago": "19h ago",
+   "last_run_ago": "20h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -424,7 +424,7 @@
    "cache_creation_30d": 2772807,
    "errors_7d": 0,
    "last_run_at": "2026-12-11 18:05:05",
-   "last_run_ago": "8h ago",
+   "last_run_ago": "9h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -526,7 +526,7 @@
    "cache_creation_30d": 4544895,
    "errors_7d": 1,
    "last_run_at": "2026-12-11 18:01:00",
-   "last_run_ago": "8h ago",
+   "last_run_ago": "9h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -565,7 +565,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-12-11 09:00:02",
-   "last_run_ago": "17h ago",
+   "last_run_ago": "18h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -617,25 +617,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :00",
    "emits_usage": true,
-   "total_runs": 1502,
+   "total_runs": 1503,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 689,
-   "cost_7d": 6.556562250000001,
-   "cost_30d": 20.763746,
-   "cost_all": 254.1528582,
-   "avg_cost_per_run": 0.1692096259653795,
-   "input_tokens_30d": 17176,
-   "output_tokens_30d": 5350403,
-   "cache_read_30d": 650567919,
-   "cache_creation_30d": 32719749,
+   "cost_7d": 6.54474216,
+   "cost_30d": 20.76309319,
+   "cost_all": 254.17856423,
+   "avg_cost_per_run": 0.1691141478576181,
+   "input_tokens_30d": 17168,
+   "output_tokens_30d": 5345486,
+   "cache_read_30d": 650369908,
+   "cache_creation_30d": 32738682,
    "errors_7d": 1,
-   "last_run_at": "2026-12-12 02:00:05",
-   "last_run_ago": "59m ago",
+   "last_run_at": "2026-12-12 03:00:04",
+   "last_run_ago": "15m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-11-28": 0.70796747,
+    "2026-11-28": 0.65624707,
     "2026-11-29": 0.95591368,
     "2026-11-30": 0.02644255,
     "2026-12-01": 0.0,
@@ -649,7 +649,7 @@
     "2026-12-09": 0.9773248400000001,
     "2026-12-10": 1.20246505,
     "2026-12-11": 1.1330022800000001,
-    "2026-12-12": 0.15834969999999998
+    "2026-12-12": 0.18405572999999997
    }
   },
   {
@@ -657,25 +657,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :05",
    "emits_usage": true,
-   "total_runs": 1590,
+   "total_runs": 1591,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 704,
-   "cost_7d": 51.447291505,
-   "cost_30d": 164.919996035,
-   "cost_all": 316.162586335,
-   "avg_cost_per_run": 0.19884439392138364,
-   "input_tokens_30d": 5272,
-   "output_tokens_30d": 454819,
-   "cache_read_30d": 103668188,
-   "cache_creation_30d": 16965242,
+   "cost_7d": 51.750843305000004,
+   "cost_30d": 165.214795035,
+   "cost_all": 316.617306535,
+   "avg_cost_per_run": 0.1990052209522313,
+   "input_tokens_30d": 5270,
+   "output_tokens_30d": 454293,
+   "cache_read_30d": 103631263,
+   "cache_creation_30d": 17004331,
    "errors_7d": 0,
-   "last_run_at": "2026-12-12 02:05:05",
-   "last_run_ago": "54m ago",
+   "last_run_at": "2026-12-12 03:05:05",
+   "last_run_ago": "10m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-11-28": 5.108134000000001,
+    "2026-11-28": 4.956997600000001,
     "2026-11-29": 7.7577498,
     "2026-11-30": 0.4387948,
     "2026-12-01": 0.0,
@@ -689,7 +689,7 @@
     "2026-12-09": 6.1199396,
     "2026-12-10": 8.0668698,
     "2026-12-11": 6.107529590000001,
-    "2026-12-12": 0.7688900000000001
+    "2026-12-12": 1.2236102
    }
   }
  ],
