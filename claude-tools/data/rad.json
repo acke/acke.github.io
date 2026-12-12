@@ -154,7 +154,7 @@
     "2026-12-12": {
      "claude-sonnet-5-5": 2.3148,
      "claude-haiku-5-5": 0.4297,
-     "claude-opus-5-5": 4.4077
+     "claude-opus-5-5": 4.9286
     }
    },
    "unpriced_tokens": {},
@@ -330,7 +330,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-12 13:04",
+ "generated": "2026-12-12 13:19",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -425,7 +425,7 @@
    "cache_creation_30d": 2791281,
    "errors_7d": 0,
    "last_run_at": "2026-12-12 06:05:05",
-   "last_run_ago": "6h ago",
+   "last_run_ago": "7h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -635,7 +635,7 @@
    "cache_creation_30d": 32881158,
    "errors_7d": 1,
    "last_run_at": "2026-12-12 13:00:04",
-   "last_run_ago": "4m ago",
+   "last_run_ago": "19m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -661,25 +661,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :05",
    "emits_usage": true,
-   "total_runs": 1600,
+   "total_runs": 1601,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 704,
-   "cost_7d": 52.671566905,
-   "cost_30d": 166.928239035,
-   "cost_all": 319.801385135,
-   "avg_cost_per_run": 0.199875865709375,
+   "cost_7d": 53.045321705,
+   "cost_30d": 167.317439035,
+   "cost_all": 320.322318935,
+   "avg_cost_per_run": 0.20007640158338538,
    "input_tokens_30d": 5266,
-   "output_tokens_30d": 452849,
-   "cache_read_30d": 103804603,
-   "cache_creation_30d": 17217790,
+   "output_tokens_30d": 452826,
+   "cache_read_30d": 103812583,
+   "cache_creation_30d": 17266298,
    "errors_7d": 0,
-   "last_run_at": "2026-12-12 12:05:05",
-   "last_run_ago": "59m ago",
+   "last_run_at": "2026-12-12 13:05:05",
+   "last_run_ago": "14m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-11-28": 3.2429128,
+    "2026-11-28": 3.097448,
     "2026-11-29": 7.7577498,
     "2026-11-30": 0.4387948,
     "2026-12-01": 0.0,
@@ -693,7 +693,7 @@
     "2026-12-09": 6.1199396,
     "2026-12-10": 8.0668698,
     "2026-12-11": 6.107529590000001,
-    "2026-12-12": 4.4076888
+    "2026-12-12": 4.9286226
    }
   }
  ],
