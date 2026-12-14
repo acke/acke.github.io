@@ -321,7 +321,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-14 13:10",
+ "generated": "2026-12-14 13:25",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -381,7 +381,7 @@
    "cache_creation_30d": 919278,
    "errors_7d": 0,
    "last_run_at": "2026-12-14 07:15:00",
-   "last_run_ago": "5h ago",
+   "last_run_ago": "6h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -626,7 +626,7 @@
    "cache_creation_30d": 33380216,
    "errors_7d": 0,
    "last_run_at": "2026-12-14 13:00:03",
-   "last_run_ago": "10m ago",
+   "last_run_ago": "25m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -654,9 +654,9 @@
    "emits_usage": true,
    "total_runs": 1649,
    "runs_24h": 24,
-   "runs_7d": 169,
+   "runs_7d": 168,
    "runs_30d": 704,
-   "cost_7d": 54.909565095,
+   "cost_7d": 54.405092495,
    "cost_30d": 172.93356254,
    "cost_all": 336.65710964,
    "avg_cost_per_run": 0.2041583442328684,
@@ -666,7 +666,7 @@
    "cache_creation_30d": 17895283,
    "errors_7d": 0,
    "last_run_at": "2026-12-14 13:05:00",
-   "last_run_ago": "5m ago",
+   "last_run_ago": "20m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
