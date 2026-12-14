@@ -117,7 +117,7 @@
      "claude-sonnet-5-5": 5.5828
     },
     "2026-12-14": {
-     "claude-sonnet-5-5": 1.2565
+     "claude-sonnet-5-5": 1.6196
     }
    },
    "unpriced_tokens": {
@@ -258,7 +258,7 @@
    }
   }
  },
- "generated": "2026-12-14 08:15",
+ "generated": "2026-12-14 08:30",
  "jobs": [],
  "top_runs": []
 }
