@@ -121,7 +121,7 @@
     },
     "2026-12-15": {
      "claude-haiku-5-5": 0.0193,
-     "claude-sonnet-5-5": 9.7399
+     "claude-sonnet-5-5": 10.0873
     }
    },
    "unpriced_tokens": {
@@ -268,7 +268,7 @@
    }
   }
  },
- "generated": "2026-12-15 21:40",
+ "generated": "2026-12-15 21:55",
  "jobs": [],
  "top_runs": []
 }
