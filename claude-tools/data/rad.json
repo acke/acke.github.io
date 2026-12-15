@@ -145,7 +145,7 @@
      "claude-haiku-5-5": 0.7506
     },
     "2026-12-15": {
-     "claude-haiku-5-5": 0.1901,
+     "claude-haiku-5-5": 0.204,
      "claude-opus-5-5": 2.7652
     }
    },
@@ -318,7 +318,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-15 06:30",
+ "generated": "2026-12-15 06:46",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -413,7 +413,7 @@
    "cache_creation_30d": 2897078,
    "errors_7d": 0,
    "last_run_at": "2026-12-15 06:05:05",
-   "last_run_ago": "25m ago",
+   "last_run_ago": "41m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -439,21 +439,21 @@
    "tool_dir": "gym-loop",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 376,
+   "total_runs": 377,
    "runs_24h": 2,
    "runs_7d": 14,
    "runs_30d": 60,
-   "cost_7d": 0.18989443,
-   "cost_30d": 0.6275106,
-   "cost_all": 32.19462016,
-   "avg_cost_per_run": 0.08562398978723404,
-   "input_tokens_30d": 298,
-   "output_tokens_30d": 44832,
-   "cache_read_30d": 6121380,
-   "cache_creation_30d": 2719255,
+   "cost_7d": 0.1905754,
+   "cost_30d": 0.6316576700000001,
+   "cost_all": 32.20853051,
+   "avg_cost_per_run": 0.0854337679310345,
+   "input_tokens_30d": 300,
+   "output_tokens_30d": 44993,
+   "cache_read_30d": 6197497,
+   "cache_creation_30d": 2735781,
    "errors_7d": 0,
-   "last_run_at": "2026-12-14 18:35:04",
-   "last_run_ago": "11h ago",
+   "last_run_at": "2026-12-15 06:35:00",
+   "last_run_ago": "11m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -470,7 +470,8 @@
     "2026-12-11": 0.027126740000000003,
     "2026-12-12": 0.027667340000000002,
     "2026-12-13": 0.027831,
-    "2026-12-14": 0.027313340000000002
+    "2026-12-14": 0.027313340000000002,
+    "2026-12-15": 0.013910350000000002
    }
   },
   {
@@ -621,7 +622,7 @@
    "cache_creation_30d": 33436395,
    "errors_7d": 0,
    "last_run_at": "2026-12-15 06:00:09",
-   "last_run_ago": "30m ago",
+   "last_run_ago": "45m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -661,7 +662,7 @@
    "cache_creation_30d": 18223913,
    "errors_7d": 0,
    "last_run_at": "2026-12-15 06:05:05",
-   "last_run_ago": "25m ago",
+   "last_run_ago": "41m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
