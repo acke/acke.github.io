@@ -15,8 +15,8 @@
      "claude-sonnet-5-5": 2.1681
     },
     "2026-11-16": {
-     "claude-sonnet-5-5": 21.241,
-     "claude-opus-5-5": 12.4285
+     "claude-sonnet-5-5": 8.493,
+     "claude-opus-5-5": 0.3756
     },
     "2026-11-17": {
      "claude-sonnet-5-5": 44.7506,
@@ -120,7 +120,7 @@
      "claude-sonnet-5-5": 10.7792
     },
     "2026-12-16": {
-     "claude-sonnet-5-5": 9.736
+     "claude-sonnet-5-5": 10.8499
     }
    },
    "unpriced_tokens": {
@@ -190,18 +190,6 @@
     ]
    ],
    "skills": {
-    "gbuild:run": {
-     "2026-11-16": [
-      2,
-      0.3698
-     ]
-    },
-    "gbuild:review": {
-     "2026-11-16": [
-      2,
-      0.0655
-     ]
-    },
     "code-review": {
      "2026-12-01": [
       1,
@@ -261,7 +249,7 @@
    }
   }
  },
- "generated": "2026-12-16 18:28",
+ "generated": "2026-12-16 23:04",
  "jobs": [],
  "top_runs": []
 }
