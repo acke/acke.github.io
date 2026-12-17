@@ -144,9 +144,9 @@
      "claude-opus-5-5": 8.3827
     },
     "2026-12-17": {
-     "claude-sonnet-5-5": 3.1677,
-     "claude-haiku-5-5": 0.4982,
-     "claude-opus-5-5": 5.5985
+     "claude-sonnet-5-5": 3.5707,
+     "claude-haiku-5-5": 0.558,
+     "claude-opus-5-5": 5.7636
     }
    },
    "unpriced_tokens": {},
@@ -309,8 +309,8 @@
       0.0843
      ],
      "2026-12-17": [
-      4,
-      0.0496
+      5,
+      0.0511
      ]
     }
    }
@@ -318,7 +318,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-17 17:50",
+ "generated": "2026-12-17 18:05",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -399,25 +399,24 @@
    "tool_dir": "gym-loop",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 380,
+   "total_runs": 381,
    "runs_24h": 2,
    "runs_7d": 14,
    "runs_30d": 60,
-   "cost_7d": 0.22679656,
-   "cost_30d": 0.753988,
-   "cost_all": 45.36248881,
-   "avg_cost_per_run": 0.11937497055263159,
-   "input_tokens_30d": 478,
-   "output_tokens_30d": 89644,
-   "cache_read_30d": 12056480,
-   "cache_creation_30d": 2942767,
+   "cost_7d": 0.22582357000000003,
+   "cost_30d": 0.7556646,
+   "cost_all": 45.3782638,
+   "avg_cost_per_run": 0.11910305459317586,
+   "input_tokens_30d": 476,
+   "output_tokens_30d": 89155,
+   "cache_read_30d": 12031490,
+   "cache_creation_30d": 2953623,
    "errors_7d": 0,
-   "last_run_at": "2026-12-17 06:05:01",
-   "last_run_ago": "11h ago",
+   "last_run_at": "2026-12-17 18:05:05",
+   "last_run_ago": "0m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-03": 0.0,
     "2026-12-04": 0.01611253,
     "2026-12-05": 0.03135346,
     "2026-12-06": 0.0322533,
@@ -431,7 +430,7 @@
     "2026-12-14": 0.03265938,
     "2026-12-15": 0.031673530000000005,
     "2026-12-16": 0.032578300000000004,
-    "2026-12-17": 0.01578726
+    "2026-12-17": 0.03156225
    }
   },
   {
@@ -503,25 +502,24 @@
    "tool_dir": "selfmail-digest",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 220,
+   "total_runs": 221,
    "runs_24h": 3,
    "runs_7d": 21,
    "runs_30d": 90,
-   "cost_7d": 6.9241489000000005,
-   "cost_30d": 22.5987338,
-   "cost_all": 65.23598545,
-   "avg_cost_per_run": 0.2965272065909091,
+   "cost_7d": 6.9680498,
+   "cost_30d": 22.7032471,
+   "cost_all": 65.60743735,
+   "avg_cost_per_run": 0.2968662323529412,
    "input_tokens_30d": 740,
-   "output_tokens_30d": 144443,
-   "cache_read_30d": 16750558,
-   "cache_creation_30d": 4869442,
+   "output_tokens_30d": 147164,
+   "cache_read_30d": 16881191,
+   "cache_creation_30d": 4885502,
    "errors_7d": 0,
-   "last_run_at": "2026-12-17 12:00:04",
-   "last_run_ago": "5h ago",
+   "last_run_at": "2026-12-17 18:00:02",
+   "last_run_ago": "5m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-03": 0.0,
     "2026-12-04": 0.3174435,
     "2026-12-05": 0.9772048,
     "2026-12-06": 0.6678263,
@@ -535,7 +533,7 @@
     "2026-12-14": 1.0143214,
     "2026-12-15": 0.9819278,
     "2026-12-16": 0.9855084999999999,
-    "2026-12-17": 0.6716350000000001
+    "2026-12-17": 1.0430869
    }
   },
   {
@@ -557,7 +555,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-12-17 09:00:02",
-   "last_run_ago": "8h ago",
+   "last_run_ago": "9h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -596,7 +594,7 @@
    "cache_creation_30d": 393587,
    "errors_7d": 0,
    "last_run_at": "2026-12-13 18:00:42",
-   "last_run_ago": "3d ago",
+   "last_run_ago": "4d ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -609,21 +607,21 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :00",
    "emits_usage": true,
-   "total_runs": 1637,
+   "total_runs": 1638,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 689,
-   "cost_7d": 7.16664788,
-   "cost_30d": 22.43025475,
-   "cost_all": 259.73074299,
-   "avg_cost_per_run": 0.15866264080024436,
-   "input_tokens_30d": 16940,
-   "output_tokens_30d": 5241611,
-   "cache_read_30d": 662898710,
-   "cache_creation_30d": 34315046,
+   "cost_7d": 7.2787819,
+   "cost_30d": 22.55303805,
+   "cost_all": 259.87785517,
+   "avg_cost_per_run": 0.15865558923687423,
+   "input_tokens_30d": 16950,
+   "output_tokens_30d": 5243241,
+   "cache_read_30d": 663697348,
+   "cache_creation_30d": 34369610,
    "errors_7d": 0,
-   "last_run_at": "2026-12-17 17:00:05",
-   "last_run_ago": "50m ago",
+   "last_run_at": "2026-12-17 18:00:02",
+   "last_run_ago": "5m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -641,7 +639,7 @@
     "2026-12-14": 1.0516592400000002,
     "2026-12-15": 1.1249140800000001,
     "2026-12-16": 1.1097804800000002,
-    "2026-12-17": 0.6747925300000001
+    "2026-12-17": 0.8219047100000001
    }
   },
   {
@@ -649,21 +647,21 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :05",
    "emits_usage": true,
-   "total_runs": 1725,
+   "total_runs": 1726,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 704,
-   "cost_7d": 54.98151553,
-   "cost_30d": 183.010930775,
-   "cost_all": 362.411782675,
-   "avg_cost_per_run": 0.210093787057971,
+   "cost_7d": 54.69053613,
+   "cost_30d": 183.029912975,
+   "cost_all": 362.576899675,
+   "avg_cost_per_run": 0.2100677286645423,
    "input_tokens_30d": 13247,
-   "output_tokens_30d": 461979,
-   "cache_read_30d": 109897756,
-   "cache_creation_30d": 19104612,
+   "output_tokens_30d": 461919,
+   "cache_read_30d": 109930187,
+   "cache_creation_30d": 19106324,
    "errors_7d": 0,
-   "last_run_at": "2026-12-17 17:05:05",
-   "last_run_ago": "45m ago",
+   "last_run_at": "2026-12-17 18:05:05",
+   "last_run_ago": "0m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -681,7 +679,7 @@
     "2026-12-14": 9.640770705000003,
     "2026-12-15": 8.081245,
     "2026-12-16": 8.3827374,
-    "2026-12-17": 5.600072035
+    "2026-12-17": 5.765189035000001
    }
   }
  ],
