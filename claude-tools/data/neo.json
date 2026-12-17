@@ -9,18 +9,17 @@
   "estimated": {
    "days": {
     "2026-11-13": {
-     "claude-sonnet-5-5": 1.1562
+     "claude-sonnet-5-5": 0.7846
     },
     "2026-11-15": {
      "claude-sonnet-5-5": 2.1681
     },
     "2026-11-16": {
-     "claude-sonnet-5-5": 8.493,
-     "claude-opus-5-5": 0.3756
+     "claude-sonnet-5-5": 8.493
     },
     "2026-11-17": {
      "claude-sonnet-5-5": 44.7506,
-     "claude-opus-5-5": 9.8294
+     "claude-opus-5-5": 8.9663
     },
     "2026-11-18": {
      "claude-sonnet-5-5": 52.1281,
@@ -252,7 +251,7 @@
    }
   }
  },
- "generated": "2026-12-17 09:25",
+ "generated": "2026-12-17 09:50",
  "jobs": [],
  "top_runs": []
 }
