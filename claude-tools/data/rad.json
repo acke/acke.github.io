@@ -149,7 +149,7 @@
     "2026-12-18": {
      "claude-sonnet-5-5": 3.2897,
      "claude-haiku-5-5": 0.6155,
-     "claude-opus-5-5": 4.4677
+     "claude-opus-5-5": 4.6268
     }
    },
    "unpriced_tokens": {},
@@ -321,7 +321,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-18 22:02",
+ "generated": "2026-12-18 22:17",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -381,7 +381,7 @@
    "cache_creation_30d": 1004684,
    "errors_7d": 0,
    "last_run_at": "2026-12-18 07:15:05",
-   "last_run_ago": "14h ago",
+   "last_run_ago": "15h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -416,7 +416,7 @@
    "cache_creation_30d": 3028383,
    "errors_7d": 0,
    "last_run_at": "2026-12-18 18:05:05",
-   "last_run_ago": "3h ago",
+   "last_run_ago": "4h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -623,7 +623,7 @@
    "cache_creation_30d": 34671629,
    "errors_7d": 0,
    "last_run_at": "2026-12-18 22:00:04",
-   "last_run_ago": "2m ago",
+   "last_run_ago": "17m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -649,25 +649,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :05",
    "emits_usage": true,
-   "total_runs": 1753,
+   "total_runs": 1754,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 706,
-   "cost_7d": 52.97992994,
-   "cost_30d": 181.988675975,
-   "cost_all": 368.146501875,
-   "avg_cost_per_run": 0.2100094135054193,
+   "cost_7d": 53.06693614,
+   "cost_30d": 181.759639775,
+   "cost_all": 368.305538875,
+   "avg_cost_per_run": 0.209980352836374,
    "input_tokens_30d": 13191,
-   "output_tokens_30d": 452662,
-   "cache_read_30d": 109435982,
-   "cache_creation_30d": 19011695,
+   "output_tokens_30d": 452408,
+   "cache_read_30d": 109498121,
+   "cache_creation_30d": 18982147,
    "errors_7d": 0,
-   "last_run_at": "2026-12-18 21:05:05",
-   "last_run_ago": "57m ago",
+   "last_run_at": "2026-12-18 22:05:05",
+   "last_run_ago": "12m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-04": 0.3017204,
+    "2026-12-04": 0.14960479999999998,
     "2026-12-05": 7.402697,
     "2026-12-06": 7.478642115000001,
     "2026-12-07": 8.2879612,
@@ -681,7 +681,7 @@
     "2026-12-15": 8.081245,
     "2026-12-16": 8.3827374,
     "2026-12-17": 6.867045835,
-    "2026-12-18": 4.4677454
+    "2026-12-18": 4.6267824
    }
   }
  ],
