@@ -149,7 +149,7 @@
      "claude-opus-5-5": 6.8655
     },
     "2026-12-18": {
-     "claude-haiku-5-5": 0.1308,
+     "claude-haiku-5-5": 0.1428,
      "claude-opus-5-5": 1.1108
     }
    },
@@ -322,7 +322,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-18 04:45",
+ "generated": "2026-12-18 05:00",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -519,7 +519,7 @@
    "cache_creation_30d": 4885502,
    "errors_7d": 0,
    "last_run_at": "2026-12-17 18:00:02",
-   "last_run_ago": "10h ago",
+   "last_run_ago": "11h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -558,7 +558,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-12-17 09:00:02",
-   "last_run_ago": "19h ago",
+   "last_run_ago": "20h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -610,23 +610,23 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :00",
    "emits_usage": true,
-   "total_runs": 1648,
+   "total_runs": 1649,
    "runs_24h": 24,
    "runs_7d": 168,
-   "runs_30d": 691,
-   "cost_7d": 7.41536696,
+   "runs_30d": 692,
+   "cost_7d": 7.39119652,
    "cost_30d": 22.78122983,
    "cost_all": 260.3979788,
-   "avg_cost_per_run": 0.15800848228155337,
+   "avg_cost_per_run": 0.1579126614918132,
    "input_tokens_30d": 16996,
    "output_tokens_30d": 5268597,
    "cache_read_30d": 666742250,
    "cache_creation_30d": 34521050,
    "errors_7d": 0,
-   "last_run_at": "2026-12-18 04:00:05",
-   "last_run_ago": "45m ago",
-   "last_run_exit": 0,
-   "in_progress": false,
+   "last_run_at": "2026-12-18 05:00:05",
+   "last_run_ago": "0m ago",
+   "last_run_exit": null,
+   "in_progress": true,
    "daily_cost": {
     "2026-12-04": 0.6020366900000002,
     "2026-12-05": 0.7167039900000002,
@@ -664,7 +664,7 @@
    "cache_creation_30d": 19096437,
    "errors_7d": 0,
    "last_run_at": "2026-12-18 04:05:05",
-   "last_run_ago": "40m ago",
+   "last_run_ago": "55m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
