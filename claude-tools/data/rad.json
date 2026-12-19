@@ -147,7 +147,7 @@
      "claude-opus-5-5": 5.0933
     },
     "2026-12-19": {
-     "claude-haiku-5-5": 0.5551,
+     "claude-haiku-5-5": 0.5558,
      "claude-sonnet-5-5": 2.8218,
      "claude-opus-5-5": 4.386
     }
@@ -321,7 +321,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-19 19:45",
+ "generated": "2026-12-19 20:00",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -518,7 +518,7 @@
    "cache_creation_30d": 5146745,
    "errors_7d": 0,
    "last_run_at": "2026-12-19 18:00:05",
-   "last_run_ago": "1h ago",
+   "last_run_ago": "2h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -557,7 +557,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-12-19 09:00:02",
-   "last_run_ago": "10h ago",
+   "last_run_ago": "11h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -609,23 +609,23 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :00",
    "emits_usage": true,
-   "total_runs": 1687,
+   "total_runs": 1688,
    "runs_24h": 24,
    "runs_7d": 168,
-   "runs_30d": 711,
-   "cost_7d": 6.90313651,
+   "runs_30d": 712,
+   "cost_7d": 6.8787046400000005,
    "cost_30d": 23.37951433,
    "cost_all": 261.71718234,
-   "avg_cost_per_run": 0.15513763031416716,
+   "avg_cost_per_run": 0.15504572413507112,
    "input_tokens_30d": 17164,
    "output_tokens_30d": 5407395,
    "cache_read_30d": 678344148,
    "cache_creation_30d": 35255732,
    "errors_7d": 0,
-   "last_run_at": "2026-12-19 19:00:04",
-   "last_run_ago": "44m ago",
-   "last_run_exit": 0,
-   "in_progress": false,
+   "last_run_at": "2026-12-19 20:00:05",
+   "last_run_ago": "0m ago",
+   "last_run_exit": null,
+   "in_progress": true,
    "daily_cost": {
     "2026-12-05": 0.11139157,
     "2026-12-06": 0.7597530700000001,
@@ -663,7 +663,7 @@
    "cache_creation_30d": 19192270,
    "errors_7d": 0,
    "last_run_at": "2026-12-19 19:05:05",
-   "last_run_ago": "39m ago",
+   "last_run_ago": "55m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
