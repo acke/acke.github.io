@@ -150,9 +150,9 @@
      "claude-opus-5-5": 5.3332
     },
     "2026-12-20": {
-     "claude-sonnet-5-5": 1.5382,
-     "claude-haiku-5-5": 0.4016,
-     "claude-opus-5-5": 3.0297
+     "claude-sonnet-5-5": 1.8519,
+     "claude-haiku-5-5": 0.4239,
+     "claude-opus-5-5": 3.1851
     }
    },
    "unpriced_tokens": {},
@@ -311,8 +311,8 @@
       0.0806
      ],
      "2026-12-20": [
-      2,
-      0.0253
+      3,
+      0.0267
      ]
     }
    }
@@ -320,7 +320,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-20 16:59",
+ "generated": "2026-12-20 17:14",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -415,7 +415,7 @@
    "cache_creation_30d": 3164097,
    "errors_7d": 0,
    "last_run_at": "2026-12-20 06:05:05",
-   "last_run_ago": "10h ago",
+   "last_run_ago": "11h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -519,7 +519,7 @@
    "cache_creation_30d": 5181760,
    "errors_7d": 0,
    "last_run_at": "2026-12-20 12:00:04",
-   "last_run_ago": "4h ago",
+   "last_run_ago": "5h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -559,7 +559,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-12-20 09:00:02",
-   "last_run_ago": "7h ago",
+   "last_run_ago": "8h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -611,25 +611,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :00",
    "emits_usage": true,
-   "total_runs": 1708,
+   "total_runs": 1709,
    "runs_24h": 24,
    "runs_7d": 168,
    "runs_30d": 719,
-   "cost_7d": 6.82655706,
-   "cost_30d": 23.35567291,
-   "cost_all": 262.41846518,
-   "avg_cost_per_run": 0.1536407875761124,
-   "input_tokens_30d": 17052,
-   "output_tokens_30d": 5416425,
-   "cache_read_30d": 674583961,
-   "cache_creation_30d": 35372484,
+   "cost_7d": 6.88078516,
+   "cost_30d": 23.386915260000002,
+   "cost_all": 262.48566667,
+   "avg_cost_per_run": 0.15359020870099474,
+   "input_tokens_30d": 17026,
+   "output_tokens_30d": 5411666,
+   "cache_read_30d": 673945986,
+   "cache_creation_30d": 35348301,
    "errors_7d": 0,
-   "last_run_at": "2026-12-20 16:00:05",
-   "last_run_ago": "59m ago",
+   "last_run_at": "2026-12-20 17:00:05",
+   "last_run_ago": "14m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-06": 0.37969637,
+    "2026-12-06": 0.31435027000000004,
     "2026-12-07": 0.76640478,
     "2026-12-08": 0.9201406799999999,
     "2026-12-09": 0.9773248400000001,
@@ -643,7 +643,7 @@
     "2026-12-17": 1.16023115,
     "2026-12-18": 0.7917525300000001,
     "2026-12-19": 0.9093687999999998,
-    "2026-12-20": 0.50116224
+    "2026-12-20": 0.56836373
    }
   },
   {
@@ -651,25 +651,25 @@
    "tool_dir": "wow-loop",
    "schedule": "hourly at :05",
    "emits_usage": true,
-   "total_runs": 1796,
+   "total_runs": 1797,
    "runs_24h": 24,
    "runs_7d": 168,
-   "runs_30d": 719,
-   "cost_7d": 48.86872554,
-   "cost_30d": 181.36073546,
-   "cost_all": 377.134926275,
-   "avg_cost_per_run": 0.20998603912861916,
-   "input_tokens_30d": 13103,
-   "output_tokens_30d": 432672,
-   "cache_read_30d": 106839038,
-   "cache_creation_30d": 19033962,
+   "runs_30d": 720,
+   "cost_7d": 48.86356034,
+   "cost_30d": 181.51616786,
+   "cost_all": 377.290358675,
+   "avg_cost_per_run": 0.2099556809543684,
+   "input_tokens_30d": 13111,
+   "output_tokens_30d": 433176,
+   "cache_read_30d": 107018480,
+   "cache_creation_30d": 19047641,
    "errors_7d": 0,
-   "last_run_at": "2026-12-20 16:05:05",
-   "last_run_ago": "54m ago",
+   "last_run_at": "2026-12-20 17:05:05",
+   "last_run_ago": "9m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-06": 2.237094715,
+    "2026-12-06": 2.082324715,
     "2026-12-07": 8.2879612,
     "2026-12-08": 8.538468,
     "2026-12-09": 6.1199396,
@@ -683,7 +683,7 @@
     "2026-12-17": 6.867045835,
     "2026-12-18": 5.093293,
     "2026-12-19": 5.333204799999999,
-    "2026-12-20": 3.029672
+    "2026-12-20": 3.1851044
    }
   }
  ],
