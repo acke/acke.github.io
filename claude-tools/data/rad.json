@@ -320,7 +320,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-20 19:31",
+ "generated": "2026-12-20 19:46",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -454,7 +454,7 @@
    "cache_creation_30d": 2904270,
    "errors_7d": 0,
    "last_run_at": "2026-12-20 18:35:05",
-   "last_run_ago": "56m ago",
+   "last_run_ago": "1h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -606,7 +606,7 @@
   {
    "label": "wow-checker",
    "tool_dir": "wow-loop",
-   "schedule": "hourly at :00",
+   "schedule": "multiple times (see plist)",
    "emits_usage": true,
    "total_runs": 1711,
    "runs_24h": 24,
@@ -622,7 +622,7 @@
    "cache_creation_30d": 35429418,
    "errors_7d": 0,
    "last_run_at": "2026-12-20 19:00:02",
-   "last_run_ago": "31m ago",
+   "last_run_ago": "46m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -646,7 +646,7 @@
   {
    "label": "wow-matcher",
    "tool_dir": "wow-loop",
-   "schedule": "hourly at :05",
+   "schedule": "multiple times (see plist)",
    "emits_usage": true,
    "total_runs": 1799,
    "runs_24h": 24,
@@ -662,7 +662,7 @@
    "cache_creation_30d": 18978749,
    "errors_7d": 0,
    "last_run_at": "2026-12-20 19:05:05",
-   "last_run_ago": "26m ago",
+   "last_run_ago": "41m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
