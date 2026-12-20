@@ -25,12 +25,10 @@
      "claude-sonnet-5-5": 13.5573
     },
     "2026-11-19": {
-     "claude-sonnet-5-5": 22.3274
+     "claude-sonnet-5-5": 13.6208
     },
     "2026-11-20": {
-     "claude-sonnet-5-5": 118.0783,
-     "claude-haiku-5-5": 1.8264,
-     "claude-opus-5-5": 8.0649
+     "claude-sonnet-5-5": 36.3263
     },
     "2026-11-21": {
      "claude-sonnet-5-5": 26.1745,
@@ -125,7 +123,7 @@
      "claude-sonnet-5-5": 22.1129
     },
     "2026-12-20": {
-     "claude-sonnet-5-5": 10.6785
+     "claude-sonnet-5-5": 11.5482
     }
    },
    "unpriced_tokens": {
@@ -164,12 +162,6 @@
      "Compromised Google Password Manager passwords"
     ],
     [
-     10.22,
-     "2026-11-20",
-     "home",
-     "Removed agentk and skills entries"
-    ],
-    [
      9.76,
      "2026-11-20",
      "repos",
@@ -192,6 +184,12 @@
      "2026-12-07",
      "home",
      "Review data migration to prod"
+    ],
+    [
+     7.33,
+     "2026-12-09",
+     "home",
+     "Review database and feedback loop"
     ]
    ],
    "skills": {
@@ -209,12 +207,6 @@
      "2026-11-24": [
       1,
       0.0491
-     ]
-    },
-    "beagle-go:review-verification-protocol": {
-     "2026-11-20": [
-      1,
-      0.0155
      ]
     },
     "swf-install-local": {
@@ -254,7 +246,7 @@
    }
   }
  },
- "generated": "2026-12-20 21:27",
+ "generated": "2026-12-20 22:03",
  "jobs": [],
  "top_runs": []
 }
