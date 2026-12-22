@@ -158,7 +158,7 @@
      "claude-opus-5-5": 0.5235
     },
     "2026-12-22": {
-     "claude-haiku-5-5": 0.0281
+     "claude-haiku-5-5": 0.0586
     }
    },
    "unpriced_tokens": {},
@@ -326,7 +326,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-22 00:48",
+ "generated": "2026-12-22 01:03",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -523,7 +523,7 @@
    "cache_creation_30d": 5231670,
    "errors_7d": 0,
    "last_run_at": "2026-12-21 18:00:05",
-   "last_run_ago": "6h ago",
+   "last_run_ago": "7h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -562,7 +562,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-12-21 09:00:01",
-   "last_run_ago": "15h ago",
+   "last_run_ago": "16h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -614,25 +614,25 @@
    "tool_dir": "wow-loop",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 1726,
-   "runs_24h": 15,
+   "total_runs": 1727,
+   "runs_24h": 16,
    "runs_7d": 154,
    "runs_30d": 705,
-   "cost_7d": 6.40088975,
-   "cost_30d": 23.25047743,
-   "cost_all": 263.24883112,
-   "avg_cost_per_run": 0.1525196008806489,
-   "input_tokens_30d": 16598,
-   "output_tokens_30d": 5292095,
-   "cache_read_30d": 661365293,
-   "cache_creation_30d": 34462790,
+   "cost_7d": 6.40765658,
+   "cost_30d": 23.26233536,
+   "cost_all": 263.27933701,
+   "avg_cost_per_run": 0.15244895020845398,
+   "input_tokens_30d": 16600,
+   "output_tokens_30d": 5294218,
+   "cache_read_30d": 661588116,
+   "cache_creation_30d": 34505630,
    "errors_7d": 0,
-   "last_run_at": "2026-12-22 00:00:00",
-   "last_run_ago": "48m ago",
+   "last_run_at": "2026-12-22 01:00:03",
+   "last_run_ago": "3m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-08": 0.88045506,
+    "2026-12-08": 0.8631055,
     "2026-12-09": 0.9773248400000001,
     "2026-12-10": 1.20246505,
     "2026-12-11": 1.1330022800000001,
@@ -646,7 +646,7 @@
     "2026-12-19": 0.9093687999999998,
     "2026-12-20": 0.7191797999999999,
     "2026-12-21": 0.58424459,
-    "2026-12-22": 0.028103789999999997
+    "2026-12-22": 0.05860968
    }
   },
   {
