@@ -19,8 +19,8 @@
      "claude-sonnet-5-5": 1.2289
     },
     "2026-11-21": {
-     "claude-opus-5-5": 0.5789,
-     "claude-haiku-5-5": 0.0465,
+     "claude-haiku-5-5": 0.0208,
+     "claude-opus-5-5": 0.1434,
      "claude-sonnet-5-5": 0.4431
     },
     "2026-11-22": {
@@ -331,7 +331,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-22 22:14",
+ "generated": "2026-12-22 22:29",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -391,7 +391,7 @@
    "cache_creation_30d": 1064414,
    "errors_7d": 0,
    "last_run_at": "2026-12-22 07:15:05",
-   "last_run_ago": "14h ago",
+   "last_run_ago": "15h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
