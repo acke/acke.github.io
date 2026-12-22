@@ -129,7 +129,7 @@
      "claude-sonnet-5-5": 10.1605
     },
     "2026-12-22": {
-     "claude-sonnet-5-5": 5.0756,
+     "claude-sonnet-5-5": 6.9679,
      "claude-opus-5-5": 3.6125
     }
    },
@@ -176,6 +176,12 @@
      "AI review eval pilot"
     ],
     [
+     8.37,
+     "2026-12-22",
+     "scratch-2026-12-20-4e41ab",
+     ""
+    ],
+    [
      8.07,
      "2026-11-28",
      "neo4j-cli",
@@ -192,12 +198,6 @@
      "2026-12-07",
      "home",
      "Review data migration to prod"
-    ],
-    [
-     7.33,
-     "2026-12-09",
-     "home",
-     "Review database and feedback loop"
     ]
    ],
    "skills": {
@@ -254,7 +254,7 @@
    }
   }
  },
- "generated": "2026-12-22 13:06",
+ "generated": "2026-12-22 13:21",
  "jobs": [],
  "top_runs": []
 }
