@@ -159,7 +159,7 @@
     },
     "2026-12-22": {
      "claude-sonnet-5-5": 3.2396,
-     "claude-haiku-5-5": 0.5064
+     "claude-haiku-5-5": 0.5197
     }
    },
    "unpriced_tokens": {},
@@ -331,7 +331,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-22 18:32",
+ "generated": "2026-12-22 18:48",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -426,7 +426,7 @@
    "cache_creation_30d": 3209913,
    "errors_7d": 0,
    "last_run_at": "2026-12-22 18:05:05",
-   "last_run_ago": "27m ago",
+   "last_run_ago": "43m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -451,25 +451,24 @@
    "tool_dir": "gym-loop",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 391,
+   "total_runs": 392,
    "runs_24h": 2,
    "runs_7d": 14,
    "runs_30d": 60,
-   "cost_7d": 0.19803321000000002,
-   "cost_30d": 0.6752929200000001,
-   "cost_all": 32.40656372,
-   "avg_cost_per_run": 0.08288123713554987,
+   "cost_7d": 0.19745156,
+   "cost_30d": 0.67701808,
+   "cost_all": 32.41986398,
+   "avg_cost_per_run": 0.08270373464285714,
    "input_tokens_30d": 302,
-   "output_tokens_30d": 43571,
-   "cache_read_30d": 6566762,
-   "cache_creation_30d": 2939048,
+   "output_tokens_30d": 43256,
+   "cache_read_30d": 6595528,
+   "cache_creation_30d": 2947023,
    "errors_7d": 0,
-   "last_run_at": "2026-12-22 06:35:05",
-   "last_run_ago": "11h ago",
+   "last_run_at": "2026-12-22 18:35:05",
+   "last_run_ago": "13m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-08": 0.01328932,
     "2026-12-09": 0.025801320000000003,
     "2026-12-10": 0.02763599,
     "2026-12-11": 0.027126740000000003,
@@ -483,7 +482,7 @@
     "2026-12-19": 0.028128930000000003,
     "2026-12-20": 0.02799212,
     "2026-12-21": 0.0275506,
-    "2026-12-22": 0.01333445
+    "2026-12-22": 0.02663471
    }
   },
   {
@@ -529,7 +528,7 @@
    "cache_creation_30d": 5277074,
    "errors_7d": 0,
    "last_run_at": "2026-12-22 18:00:02",
-   "last_run_ago": "32m ago",
+   "last_run_ago": "48m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
