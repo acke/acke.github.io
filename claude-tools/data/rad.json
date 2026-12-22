@@ -159,7 +159,7 @@
     },
     "2026-12-22": {
      "claude-sonnet-5-5": 2.9028,
-     "claude-haiku-5-5": 0.4547
+     "claude-haiku-5-5": 0.4682
     }
    },
    "unpriced_tokens": {},
@@ -331,7 +331,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-22 15:45",
+ "generated": "2026-12-22 16:00",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -530,7 +530,7 @@
    "cache_creation_30d": 5262875,
    "errors_7d": 0,
    "last_run_at": "2026-12-22 12:00:05",
-   "last_run_ago": "3h ago",
+   "last_run_ago": "4h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -570,7 +570,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-12-22 09:00:02",
-   "last_run_ago": "6h ago",
+   "last_run_ago": "7h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -622,25 +622,25 @@
    "tool_dir": "wow-loop",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 1741,
+   "total_runs": 1742,
    "runs_24h": 24,
    "runs_7d": 154,
    "runs_30d": 705,
-   "cost_7d": 6.2334952800000005,
-   "cost_30d": 23.40846222,
+   "cost_7d": 6.17411481,
+   "cost_30d": 23.38930143,
    "cost_all": 263.80863355,
-   "avg_cost_per_run": 0.1515270726881103,
-   "input_tokens_30d": 16586,
-   "output_tokens_30d": 5285765,
-   "cache_read_30d": 662722776,
-   "cache_creation_30d": 34729088,
+   "avg_cost_per_run": 0.15144008814580942,
+   "input_tokens_30d": 16562,
+   "output_tokens_30d": 5277673,
+   "cache_read_30d": 661890877,
+   "cache_creation_30d": 34695121,
    "errors_7d": 0,
-   "last_run_at": "2026-12-22 15:00:05",
-   "last_run_ago": "45m ago",
-   "last_run_exit": 0,
-   "in_progress": false,
+   "last_run_at": "2026-12-22 16:00:05",
+   "last_run_ago": "0m ago",
+   "last_run_exit": null,
+   "in_progress": true,
    "daily_cost": {
-    "2026-12-08": 0.27499345000000003,
+    "2026-12-08": 0.25231371,
     "2026-12-09": 0.9773248400000001,
     "2026-12-10": 1.20246505,
     "2026-12-11": 1.1330022800000001,
