@@ -132,8 +132,8 @@
      "claude-opus-5-5": 5.6509
     },
     "2026-12-23": {
-     "claude-sonnet-5-5": 1.7246,
-     "claude-opus-5-5": 3.4802
+     "claude-opus-5-5": 4.0972,
+     "claude-sonnet-5-5": 1.7246
     }
    },
    "unpriced_tokens": {
@@ -257,7 +257,7 @@
    }
   }
  },
- "generated": "2026-12-23 12:35",
+ "generated": "2026-12-23 12:50",
  "jobs": [],
  "top_runs": []
 }
