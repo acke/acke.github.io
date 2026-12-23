@@ -149,7 +149,7 @@
      "claude-haiku-5-5": 0.5197
     },
     "2026-12-23": {
-     "claude-sonnet-5-5": 2.3964,
+     "claude-sonnet-5-5": 3.1859,
      "claude-haiku-5-5": 0.0294
     }
    },
@@ -322,28 +322,28 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-23 09:21",
+ "generated": "2026-12-23 09:36",
  "jobs": [
   {
    "label": "claude-blog-harvest",
    "tool_dir": "blog-harvest",
    "schedule": "09:30",
    "emits_usage": true,
-   "total_runs": 82,
+   "total_runs": 83,
    "runs_24h": 1,
    "runs_7d": 7,
    "runs_30d": 30,
-   "cost_7d": 4.0781335,
-   "cost_30d": 13.919114100000002,
-   "cost_all": 59.3228856,
-   "avg_cost_per_run": 0.7234498243902439,
-   "input_tokens_30d": 828,
-   "output_tokens_30d": 219439,
-   "cache_read_30d": 29574481,
-   "cache_creation_30d": 2191405,
+   "cost_7d": 4.0891684,
+   "cost_30d": 14.105492100000001,
+   "cost_all": 59.9695278,
+   "avg_cost_per_run": 0.7225244313253012,
+   "input_tokens_30d": 840,
+   "output_tokens_30d": 221563,
+   "cache_read_30d": 30235821,
+   "cache_creation_30d": 2216150,
    "errors_7d": 0,
-   "last_run_at": "2026-12-22 09:30:05",
-   "last_run_ago": "23h ago",
+   "last_run_at": "2026-12-23 09:30:05",
+   "last_run_ago": "6m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -360,7 +360,8 @@
     "2026-12-19": 0.5933438,
     "2026-12-20": 0.4636715,
     "2026-12-21": 0.5106649000000001,
-    "2026-12-22": 0.6424401000000001
+    "2026-12-22": 0.6424401000000001,
+    "2026-12-23": 0.6466422
    }
   },
   {
@@ -457,7 +458,7 @@
    "cache_creation_30d": 2952036,
    "errors_7d": 0,
    "last_run_at": "2026-12-23 06:35:05",
-   "last_run_ago": "2h ago",
+   "last_run_ago": "3h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -561,7 +562,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-12-23 09:00:02",
-   "last_run_ago": "21m ago",
+   "last_run_ago": "36m ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
