@@ -18,28 +18,26 @@
      "claude-sonnet-5-5": 8.493
     },
     "2026-11-17": {
-     "claude-sonnet-5-5": 33.5497,
+     "claude-sonnet-5-5": 1.0858,
      "claude-opus-5-5": 0.974
     },
     "2026-11-18": {
-     "claude-sonnet-5-5": 13.5573
+     "claude-sonnet-5-5": 1.0427
     },
     "2026-11-19": {
-     "claude-sonnet-5-5": 13.6208
+     "claude-sonnet-5-5": 6.0428
     },
     "2026-11-20": {
-     "claude-sonnet-5-5": 30.3627
+     "claude-sonnet-5-5": 15.1173
     },
     "2026-11-21": {
-     "claude-sonnet-5-5": 13.5374
+     "claude-sonnet-5-5": 2.477
     },
     "2026-11-22": {
-     "claude-sonnet-5-5": 12.3664,
-     "claude-opus-5-5": 0.7166
+     "claude-sonnet-5-5": 0.6447
     },
     "2026-11-23": {
-     "claude-sonnet-5-5": 29.4049,
-     "claude-haiku-5-5": 0.0015
+     "claude-sonnet-5-5": 17.0723
     },
     "2026-11-24": {
      "claude-sonnet-5-5": 45.1394,
@@ -143,12 +141,6 @@
    },
    "top_sessions": [
     [
-     69.57,
-     "2026-11-21",
-     "repos",
-     "Neo4j-cli software factory plan"
-    ],
-    [
      33.19,
      "2026-11-26",
      "repos",
@@ -201,6 +193,12 @@
      "2026-12-07",
      "home",
      "Review data migration to prod"
+    ],
+    [
+     7.33,
+     "2026-12-09",
+     "home",
+     "Review database and feedback loop"
     ]
    ],
    "skills": {
@@ -257,7 +255,7 @@
    }
   }
  },
- "generated": "2026-12-23 14:06",
+ "generated": "2026-12-23 14:21",
  "jobs": [],
  "top_runs": []
 }
