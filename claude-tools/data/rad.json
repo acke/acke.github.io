@@ -148,7 +148,7 @@
      "claude-haiku-5-5": 0.2893
     },
     "2026-12-24": {
-     "claude-haiku-5-5": 0.0173
+     "claude-haiku-5-5": 0.0312
     }
    },
    "unpriced_tokens": {},
@@ -316,7 +316,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-24 06:12",
+ "generated": "2026-12-24 06:54",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -337,7 +337,7 @@
    "cache_creation_30d": 2216150,
    "errors_7d": 0,
    "last_run_at": "2026-12-23 09:30:05",
-   "last_run_ago": "20h ago",
+   "last_run_ago": "21h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -376,7 +376,7 @@
    "cache_creation_30d": 1071381,
    "errors_7d": 0,
    "last_run_at": "2026-12-23 07:15:05",
-   "last_run_ago": "22h ago",
+   "last_run_ago": "23h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -411,7 +411,7 @@
    "cache_creation_30d": 3244440,
    "errors_7d": 0,
    "last_run_at": "2026-12-24 06:05:04",
-   "last_run_ago": "7m ago",
+   "last_run_ago": "49m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -437,25 +437,25 @@
    "tool_dir": "gym-loop",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 394,
+   "total_runs": 395,
    "runs_24h": 2,
    "runs_7d": 14,
    "runs_30d": 60,
-   "cost_7d": 0.19279889,
-   "cost_30d": 0.68026572,
-   "cost_all": 32.44591898,
-   "avg_cost_per_run": 0.08235004817258884,
+   "cost_7d": 0.19266277,
+   "cost_30d": 0.68299102,
+   "cost_all": 32.45979307,
+   "avg_cost_per_run": 0.0821766913164557,
    "input_tokens_30d": 300,
-   "output_tokens_30d": 42834,
-   "cache_read_30d": 6590992,
-   "cache_creation_30d": 2964544,
+   "output_tokens_30d": 42722,
+   "cache_read_30d": 6623282,
+   "cache_creation_30d": 2976836,
    "errors_7d": 0,
-   "last_run_at": "2026-12-23 18:35:05",
-   "last_run_ago": "11h ago",
+   "last_run_at": "2026-12-24 06:42:04",
+   "last_run_ago": "12m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-10": 0.02763599,
+    "2026-12-10": 0.01374819,
     "2026-12-11": 0.027126740000000003,
     "2026-12-12": 0.027667340000000002,
     "2026-12-13": 0.027831,
@@ -468,7 +468,8 @@
     "2026-12-20": 0.02799212,
     "2026-12-21": 0.0275506,
     "2026-12-22": 0.02663471,
-    "2026-12-23": 0.026055000000000002
+    "2026-12-23": 0.026055000000000002,
+    "2026-12-24": 0.013874090000000002
    }
   },
   {
