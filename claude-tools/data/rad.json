@@ -16,9 +16,9 @@
      "claude-sonnet-5-5": 1.3336
     },
     "2026-11-24": {
-     "claude-sonnet-5-5": 5.8358,
-     "claude-haiku-5-5": 0.4887,
-     "claude-opus-5-5": 3.8853
+     "claude-opus-5-5": 1.3705,
+     "claude-haiku-5-5": 0.1223,
+     "claude-sonnet-5-5": 2.9983
     },
     "2026-11-25": {
      "claude-sonnet-5-5": 3.1271,
@@ -208,8 +208,8 @@
    "skills": {
     "reflect": {
      "2026-11-24": [
-      7,
-      0.0659
+      1,
+      0.0013
      ],
      "2026-11-25": [
       8,
@@ -321,7 +321,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-24 19:09",
+ "generated": "2026-12-24 19:24",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -381,7 +381,7 @@
    "cache_creation_30d": 1080474,
    "errors_7d": 0,
    "last_run_at": "2026-12-24 07:15:05",
-   "last_run_ago": "11h ago",
+   "last_run_ago": "12h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -455,7 +455,7 @@
    "cache_creation_30d": 2991983,
    "errors_7d": 0,
    "last_run_at": "2026-12-24 18:35:05",
-   "last_run_ago": "34m ago",
+   "last_run_ago": "49m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
