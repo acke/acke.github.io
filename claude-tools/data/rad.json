@@ -148,7 +148,7 @@
      "claude-haiku-5-5": 0.2893
     },
     "2026-12-24": {
-     "claude-sonnet-5-5": 0.2878,
+     "claude-sonnet-5-5": 0.5569,
      "claude-haiku-5-5": 0.0312
     }
    },
@@ -317,7 +317,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-24 07:09",
+ "generated": "2026-12-24 07:24",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -363,25 +363,24 @@
    "tool_dir": "dagskoll",
    "schedule": "weekdays 07:15",
    "emits_usage": true,
-   "total_runs": 59,
+   "total_runs": 60,
    "runs_24h": 1,
    "runs_7d": 5,
    "runs_30d": 22,
-   "cost_7d": 1.3800115000000002,
-   "cost_30d": 4.7991734,
-   "cost_all": 15.129831600000001,
-   "avg_cost_per_run": 0.2564378237288136,
+   "cost_7d": 1.3738272,
+   "cost_30d": 4.8351961,
+   "cost_all": 15.3914545,
+   "avg_cost_per_run": 0.25652424166666665,
    "input_tokens_30d": 112,
-   "output_tokens_30d": 24695,
-   "cache_read_30d": 2664754,
-   "cache_creation_30d": 1071381,
+   "output_tokens_30d": 24455,
+   "cache_read_30d": 2685261,
+   "cache_creation_30d": 1080474,
    "errors_7d": 0,
-   "last_run_at": "2026-12-23 07:15:05",
-   "last_run_ago": "23h ago",
+   "last_run_at": "2026-12-24 07:15:05",
+   "last_run_ago": "9m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-10": 0.306068,
     "2026-12-11": 0.2638112,
     "2026-12-14": 0.3193505,
     "2026-12-15": 0.26555300000000004,
@@ -390,7 +389,8 @@
     "2026-12-18": 0.27055070000000003,
     "2026-12-21": 0.30798890000000007,
     "2026-12-22": 0.2693684,
-    "2026-12-23": 0.2642963
+    "2026-12-23": 0.2642963,
+    "2026-12-24": 0.2616229
    }
   },
   {
@@ -452,7 +452,7 @@
    "cache_creation_30d": 2976836,
    "errors_7d": 0,
    "last_run_at": "2026-12-24 06:42:04",
-   "last_run_ago": "27m ago",
+   "last_run_ago": "42m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -664,7 +664,7 @@
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-10": 5.654712600000001,
+    "2026-12-10": 5.132320600000001,
     "2026-12-11": 6.107529590000001,
     "2026-12-12": 7.943603599999998,
     "2026-12-13": 7.369657600000002,
