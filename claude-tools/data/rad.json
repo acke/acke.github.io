@@ -148,7 +148,7 @@
      "claude-haiku-5-5": 0.2893
     },
     "2026-12-24": {
-     "claude-sonnet-5-5": 1.8537,
+     "claude-sonnet-5-5": 2.6574,
      "claude-haiku-5-5": 0.0312
     }
    },
@@ -312,8 +312,8 @@
       0.0237
      ],
      "2026-12-24": [
-      2,
-      0.051
+      3,
+      0.0757
      ]
     }
    }
@@ -321,32 +321,31 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-24 09:21",
+ "generated": "2026-12-24 09:36",
  "jobs": [
   {
    "label": "claude-blog-harvest",
    "tool_dir": "blog-harvest",
    "schedule": "09:30",
    "emits_usage": true,
-   "total_runs": 83,
+   "total_runs": 84,
    "runs_24h": 1,
    "runs_7d": 7,
    "runs_30d": 30,
-   "cost_7d": 4.0891684,
-   "cost_30d": 14.105492100000001,
-   "cost_all": 59.9695278,
-   "avg_cost_per_run": 0.7225244313253012,
-   "input_tokens_30d": 840,
-   "output_tokens_30d": 221563,
-   "cache_read_30d": 30235821,
-   "cache_creation_30d": 2216150,
+   "cost_7d": 4.024346100000001,
+   "cost_30d": 14.263445400000002,
+   "cost_all": 60.6257492,
+   "avg_cost_per_run": 0.7217351095238096,
+   "input_tokens_30d": 848,
+   "output_tokens_30d": 221892,
+   "cache_read_30d": 30782734,
+   "cache_creation_30d": 2241139,
    "errors_7d": 0,
-   "last_run_at": "2026-12-23 09:30:05",
-   "last_run_ago": "23h ago",
+   "last_run_at": "2026-12-24 09:30:05",
+   "last_run_ago": "6m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-10": 0.5512598999999999,
     "2026-12-11": 0.6195376000000002,
     "2026-12-12": 0.551716,
     "2026-12-13": 0.4363109000000001,
@@ -359,7 +358,8 @@
     "2026-12-20": 0.4636715,
     "2026-12-21": 0.5106649000000001,
     "2026-12-22": 0.6424401000000001,
-    "2026-12-23": 0.6466422
+    "2026-12-23": 0.6466422,
+    "2026-12-24": 0.6562214000000002
    }
   },
   {
@@ -560,7 +560,7 @@
    "cache_creation_30d": 0,
    "errors_7d": 0,
    "last_run_at": "2026-12-24 09:00:59",
-   "last_run_ago": "20m ago",
+   "last_run_ago": "35m ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
