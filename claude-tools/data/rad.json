@@ -147,7 +147,7 @@
      "claude-haiku-5-5": 0.274
     },
     "2026-12-25": {
-     "claude-haiku-5-5": 0.0164,
+     "claude-haiku-5-5": 0.0312,
      "claude-sonnet-5-5": 0.3741
     }
    },
@@ -320,7 +320,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-25 18:29",
+ "generated": "2026-12-25 18:44",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -341,7 +341,7 @@
    "cache_creation_30d": 2155816,
    "errors_7d": 1,
    "last_run_at": "2026-12-25 09:34:38",
-   "last_run_ago": "8h ago",
+   "last_run_ago": "9h ago",
    "last_run_exit": 1,
    "in_progress": false,
    "daily_cost": {
@@ -415,7 +415,7 @@
    "cache_creation_30d": 3208400,
    "errors_7d": 1,
    "last_run_at": "2026-12-25 18:05:05",
-   "last_run_ago": "24m ago",
+   "last_run_ago": "39m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -440,25 +440,24 @@
    "tool_dir": "gym-loop",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 397,
+   "total_runs": 398,
    "runs_24h": 2,
    "runs_7d": 14,
    "runs_30d": 60,
-   "cost_7d": 0.17935776,
-   "cost_30d": 0.67511222,
-   "cost_all": 32.47470911,
-   "avg_cost_per_run": 0.08180027483627204,
+   "cost_7d": 0.17997014,
+   "cost_30d": 0.67672149,
+   "cost_all": 32.48952776,
+   "avg_cost_per_run": 0.08163197929648242,
    "input_tokens_30d": 294,
-   "output_tokens_30d": 41824,
-   "cache_read_30d": 6538022,
-   "cache_creation_30d": 2943953,
+   "output_tokens_30d": 42357,
+   "cache_read_30d": 6556659,
+   "cache_creation_30d": 2949735,
    "errors_7d": 1,
-   "last_run_at": "2026-12-25 06:35:49",
-   "last_run_ago": "11h ago",
-   "last_run_exit": 1,
+   "last_run_at": "2026-12-25 18:35:05",
+   "last_run_ago": "9m ago",
+   "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
-    "2026-12-11": 0.013782550000000001,
     "2026-12-12": 0.027667340000000002,
     "2026-12-13": 0.027831,
     "2026-12-14": 0.027313340000000002,
@@ -472,7 +471,7 @@
     "2026-12-22": 0.02663471,
     "2026-12-23": 0.026055000000000002,
     "2026-12-24": 0.028790130000000004,
-    "2026-12-25": 0.0
+    "2026-12-25": 0.014818650000000003
    }
   },
   {
@@ -518,7 +517,7 @@
    "cache_creation_30d": 5251884,
    "errors_7d": 2,
    "last_run_at": "2026-12-25 18:00:05",
-   "last_run_ago": "29m ago",
+   "last_run_ago": "44m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
