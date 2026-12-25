@@ -320,7 +320,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-25 20:15",
+ "generated": "2026-12-25 20:30",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -380,7 +380,7 @@
    "cache_creation_30d": 1024401,
    "errors_7d": 1,
    "last_run_at": "2026-12-25 07:16:03",
-   "last_run_ago": "12h ago",
+   "last_run_ago": "13h ago",
    "last_run_exit": 1,
    "in_progress": false,
    "daily_cost": {
