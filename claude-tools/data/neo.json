@@ -25,25 +25,16 @@
      "claude-sonnet-5-5": 1.0427
     },
     "2026-11-19": {
-     "claude-sonnet-5-5": 6.0428
+     "claude-sonnet-5-5": 5.2486
     },
     "2026-11-20": {
-     "claude-sonnet-5-5": 14.8901
-    },
-    "2026-11-21": {
-     "claude-sonnet-5-5": 2.477
-    },
-    "2026-11-22": {
-     "claude-sonnet-5-5": 0.6447
-    },
-    "2026-11-23": {
-     "claude-sonnet-5-5": 3.5186
+     "claude-sonnet-5-5": 1.1293
     },
     "2026-11-24": {
-     "claude-sonnet-5-5": 43.1249
+     "claude-sonnet-5-5": 25.7068
     },
     "2026-11-25": {
-     "claude-sonnet-5-5": 28.8537,
+     "claude-sonnet-5-5": 21.877,
      "claude-haiku-5-5": 0.067
     },
     "2026-11-26": {
@@ -136,7 +127,7 @@
      "claude-sonnet-5-5": 5.3355
     },
     "2026-12-25": {
-     "claude-sonnet-5-5": 1.1151,
+     "claude-sonnet-5-5": 1.2563,
      "claude-opus-5-5": 1.375
     }
    },
@@ -171,12 +162,6 @@
      "Compromised Google Password Manager passwords"
     ],
     [
-     15.81,
-     "2026-11-24",
-     "repos",
-     "AI review eval pilot"
-    ],
-    [
      9.2,
      "2026-12-22",
      "scratch-2026-12-20-4e41ab",
@@ -205,6 +190,12 @@
      "2026-12-09",
      "home",
      "Review database and feedback loop"
+    ],
+    [
+     7.26,
+     "2026-12-08",
+     "home",
+     "Neo4j Aura review findings submission plan"
     ]
    ],
    "skills": {
@@ -267,7 +258,7 @@
    }
   }
  },
- "generated": "2026-12-25 14:34",
+ "generated": "2026-12-25 14:49",
  "jobs": [],
  "top_runs": []
 }
