@@ -37,11 +37,10 @@
      "claude-sonnet-5-5": 0.6447
     },
     "2026-11-23": {
-     "claude-sonnet-5-5": 8.49
+     "claude-sonnet-5-5": 3.5186
     },
     "2026-11-24": {
-     "claude-sonnet-5-5": 44.3291,
-     "claude-haiku-5-5": 0.0104
+     "claude-sonnet-5-5": 43.1249
     },
     "2026-11-25": {
      "claude-sonnet-5-5": 28.8537,
@@ -258,7 +257,7 @@
    }
   }
  },
- "generated": "2026-12-25 10:07",
+ "generated": "2026-12-25 14:19",
  "jobs": [],
  "top_runs": []
 }
