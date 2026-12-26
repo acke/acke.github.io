@@ -34,11 +34,11 @@
      "claude-sonnet-5-5": 25.7068
     },
     "2026-11-25": {
-     "claude-sonnet-5-5": 20.4549,
+     "claude-sonnet-5-5": 20.0797,
      "claude-haiku-5-5": 0.067
     },
     "2026-11-26": {
-     "claude-sonnet-5-5": 93.5478,
+     "claude-sonnet-5-5": 92.051,
      "claude-opus-5-5": 3.0101,
      "claude-haiku-5-5": 0.0075
     },
@@ -131,8 +131,8 @@
      "claude-opus-5-5": 1.375
     },
     "2026-12-26": {
-     "claude-sonnet-5-5": 0.3206,
-     "claude-opus-5-5": 1.6453
+     "claude-sonnet-5-5": 2.2271,
+     "claude-opus-5-5": 3.1117
     }
    },
    "unpriced_tokens": {
@@ -166,8 +166,8 @@
      "Compromised Google Password Manager passwords"
     ],
     [
-     9.2,
-     "2026-12-22",
+     10.19,
+     "2026-12-26",
      "scratch-2026-12-20-4e41ab",
      ""
     ],
@@ -262,7 +262,7 @@
    }
   }
  },
- "generated": "2026-12-26 11:08",
+ "generated": "2026-12-26 11:24",
  "jobs": [],
  "top_runs": []
 }
