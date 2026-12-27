@@ -31,16 +31,10 @@
      "claude-sonnet-5-5": 1.1293
     },
     "2026-11-24": {
-     "claude-sonnet-5-5": 25.7068
-    },
-    "2026-11-25": {
-     "claude-sonnet-5-5": 18.026
-    },
-    "2026-11-26": {
-     "claude-sonnet-5-5": 41.8912
+     "claude-sonnet-5-5": 0.4972
     },
     "2026-11-27": {
-     "claude-sonnet-5-5": 16.8674
+     "claude-sonnet-5-5": 8.1288
     },
     "2026-11-28": {
      "claude-opus-5-5": 15.5149,
@@ -130,6 +124,9 @@
     "2026-12-26": {
      "claude-sonnet-5-5": 2.7812,
      "claude-opus-5-5": 3.2327
+    },
+    "2026-12-27": {
+     "claude-sonnet-5-5": 1.4645
     }
    },
    "unpriced_tokens": {
@@ -138,12 +135,6 @@
     "accounts/fireworks/models/glm-5p3": 49756142
    },
    "top_sessions": [
-    [
-     33.19,
-     "2026-11-26",
-     "repos",
-     "Nights watch SWF CLI"
-    ],
     [
      32.98,
      "2026-12-08",
@@ -155,12 +146,6 @@
      "2026-12-11",
      "neo4j-swf",
      "Neo4j-review-kit in neo SWF"
-    ],
-    [
-     25.82,
-     "2026-11-26",
-     "neo4j-cli",
-     "Compromised Google Password Manager passwords"
     ],
     [
      10.19,
@@ -197,6 +182,18 @@
      "2026-12-08",
      "home",
      "Neo4j Aura review findings submission plan"
+    ],
+    [
+     6.39,
+     "2026-12-14",
+     "home",
+     "Agentic E2E verification RFC"
+    ],
+    [
+     6.26,
+     "2026-12-18",
+     "home",
+     "Neo4j-cloud PR 82629 bot findings"
     ]
    ],
    "skills": {
@@ -208,18 +205,6 @@
      "2026-12-08": [
       1,
       0.0
-     ]
-    },
-    "swf-setup-repo": {
-     "2026-11-24": [
-      1,
-      0.0491
-     ]
-    },
-    "swf-install-local": {
-     "2026-11-25": [
-      1,
-      0.0508
      ]
     },
     "reflect": {
@@ -259,7 +244,7 @@
    }
   }
  },
- "generated": "2026-12-27 17:38",
+ "generated": "2026-12-27 17:54",
  "jobs": [],
  "top_runs": []
 }
