@@ -143,7 +143,7 @@
      "claude-haiku-5-5": 0.3327
     },
     "2026-12-29": {
-     "claude-haiku-5-5": 0.0174
+     "claude-haiku-5-5": 0.0392
     }
    },
    "unpriced_tokens": {},
@@ -364,7 +364,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-29 06:29",
+ "generated": "2026-12-29 06:44",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -387,7 +387,7 @@
    "errors_30d": 6,
    "errors_all": 8,
    "last_run_at": "2026-12-28 09:30:05",
-   "last_run_ago": "20h ago",
+   "last_run_ago": "21h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -590,7 +590,7 @@
    "errors_30d": 10,
    "errors_all": 11,
    "last_run_at": "2026-12-29 06:05:05",
-   "last_run_ago": "24m ago",
+   "last_run_ago": "39m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -688,23 +688,23 @@
    "tool_dir": "gym-loop",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 404,
+   "total_runs": 405,
    "runs_24h": 2,
    "runs_7d": 14,
    "runs_30d": 60,
-   "cost_7d": 0.18199452000000002,
-   "cost_30d": 0.6860580900000001,
-   "cost_all": 32.57522379,
-   "avg_cost_per_run": 0.08063174205445545,
-   "input_tokens_30d": 296,
-   "output_tokens_30d": 41552,
-   "cache_read_30d": 6713569,
-   "cache_creation_30d": 2990584,
+   "cost_7d": 0.19042313,
+   "cost_30d": 0.6951234900000001,
+   "cost_all": 32.59698685,
+   "avg_cost_per_run": 0.08048638728395062,
+   "input_tokens_30d": 310,
+   "output_tokens_30d": 43525,
+   "cache_read_30d": 7216999,
+   "cache_creation_30d": 3005800,
    "errors_7d": 1,
    "errors_30d": 10,
    "errors_all": 10,
-   "last_run_at": "2026-12-28 18:35:05",
-   "last_run_ago": "11h ago",
+   "last_run_at": "2026-12-29 06:35:05",
+   "last_run_ago": "9m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -793,7 +793,8 @@
     "2026-12-25": 0.014818650000000003,
     "2026-12-26": 0.0179501,
     "2026-12-27": 0.040183250000000004,
-    "2026-12-28": 0.02756268
+    "2026-12-28": 0.02756268,
+    "2026-12-29": 0.02176306
    }
   },
   {
