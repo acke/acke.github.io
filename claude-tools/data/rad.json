@@ -143,7 +143,7 @@
      "claude-haiku-5-5": 0.3327
     },
     "2026-12-29": {
-     "claude-sonnet-5-5": 0.2977,
+     "claude-sonnet-5-5": 0.6059,
      "claude-haiku-5-5": 0.0392
     }
    },
@@ -365,7 +365,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-29 07:15",
+ "generated": "2026-12-29 07:30",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -388,7 +388,7 @@
    "errors_30d": 6,
    "errors_all": 8,
    "last_run_at": "2026-12-28 09:30:05",
-   "last_run_ago": "21h ago",
+   "last_run_ago": "22h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -486,23 +486,23 @@
    "tool_dir": "dagskoll",
    "schedule": "weekdays 07:15",
    "emits_usage": true,
-   "total_runs": 62,
+   "total_runs": 63,
    "runs_24h": 1,
    "runs_7d": 5,
-   "runs_30d": 21,
-   "cost_7d": 1.1002627999999999,
-   "cost_30d": 4.286297,
-   "cost_all": 15.6964297,
-   "avg_cost_per_run": 0.25316822096774194,
-   "input_tokens_30d": 92,
-   "output_tokens_30d": 20103,
-   "cache_read_30d": 2193750,
-   "cache_creation_30d": 966427,
+   "runs_30d": 22,
+   "cost_7d": 1.1236487,
+   "cost_30d": 4.5790513,
+   "cost_all": 15.989184,
+   "avg_cost_per_run": 0.2537965714285714,
+   "input_tokens_30d": 98,
+   "output_tokens_30d": 21232,
+   "cache_read_30d": 2347513,
+   "cache_creation_30d": 1032946,
    "errors_7d": 1,
    "errors_30d": 6,
    "errors_all": 6,
-   "last_run_at": "2026-12-28 07:15:05",
-   "last_run_ago": "23h ago",
+   "last_run_at": "2026-12-29 07:15:05",
+   "last_run_ago": "15m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -567,7 +567,8 @@
     "2026-12-23": 0.2642963,
     "2026-12-24": 0.2616229,
     "2026-12-25": 0.0,
-    "2026-12-28": 0.3049752
+    "2026-12-28": 0.3049752,
+    "2026-12-29": 0.2927543
    }
   },
   {
@@ -705,7 +706,7 @@
    "errors_30d": 10,
    "errors_all": 10,
    "last_run_at": "2026-12-29 06:35:05",
-   "last_run_ago": "39m ago",
+   "last_run_ago": "55m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
