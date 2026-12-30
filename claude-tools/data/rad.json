@@ -147,7 +147,7 @@
      "claude-haiku-5-5": 0.2876
     },
     "2026-12-30": {
-     "claude-sonnet-5-5": 0.3572,
+     "claude-sonnet-5-5": 0.6405,
      "claude-haiku-5-5": 0.0343
     }
    },
@@ -373,7 +373,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-30 07:13",
+ "generated": "2026-12-30 07:28",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -495,23 +495,23 @@
    "tool_dir": "dagskoll",
    "schedule": "weekdays 07:15",
    "emits_usage": true,
-   "total_runs": 63,
+   "total_runs": 64,
    "runs_24h": 1,
    "runs_7d": 5,
    "runs_30d": 22,
-   "cost_7d": 1.1236487,
-   "cost_30d": 4.5790513,
-   "cost_all": 15.989184,
-   "avg_cost_per_run": 0.2537965714285714,
-   "input_tokens_30d": 98,
-   "output_tokens_30d": 21232,
-   "cache_read_30d": 2347513,
-   "cache_creation_30d": 1032946,
+   "cost_7d": 1.1348781,
+   "cost_30d": 4.854577,
+   "cost_all": 16.2647097,
+   "avg_cost_per_run": 0.2541360890625,
+   "input_tokens_30d": 102,
+   "output_tokens_30d": 21877,
+   "cache_read_30d": 2425590,
+   "cache_creation_30d": 1098261,
    "errors_7d": 1,
-   "errors_30d": 6,
+   "errors_30d": 5,
    "errors_all": 6,
-   "last_run_at": "2026-12-29 07:15:05",
-   "last_run_ago": "23h ago",
+   "last_run_at": "2026-12-30 07:15:05",
+   "last_run_ago": "13m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -577,7 +577,8 @@
     "2026-12-24": 0.2616229,
     "2026-12-25": 0.0,
     "2026-12-28": 0.3049752,
-    "2026-12-29": 0.2927543
+    "2026-12-29": 0.2927543,
+    "2026-12-30": 0.2755257
    }
   },
   {
@@ -716,7 +717,7 @@
    "errors_30d": 9,
    "errors_all": 10,
    "last_run_at": "2026-12-30 06:35:02",
-   "last_run_ago": "38m ago",
+   "last_run_ago": "53m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
