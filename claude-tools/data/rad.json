@@ -148,7 +148,7 @@
     },
     "2026-12-30": {
      "claude-sonnet-5-5": 2.1847,
-     "claude-haiku-5-5": 0.0841
+     "claude-haiku-5-5": 0.0952
     }
    },
    "unpriced_tokens": {},
@@ -377,7 +377,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-30 11:00",
+ "generated": "2026-12-30 11:15",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -516,7 +516,7 @@
    "errors_30d": 5,
    "errors_all": 6,
    "last_run_at": "2026-12-30 07:15:05",
-   "last_run_ago": "3h ago",
+   "last_run_ago": "4h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -607,7 +607,7 @@
    "errors_30d": 9,
    "errors_all": 11,
    "last_run_at": "2026-12-30 06:05:05",
-   "last_run_ago": "4h ago",
+   "last_run_ago": "5h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -1141,21 +1141,21 @@
    "runs_24h": 8,
    "runs_7d": 41,
    "runs_30d": 563,
-   "cost_7d": 1.75256199,
-   "cost_30d": 18.781338050000002,
-   "cost_all": 265.69801517,
-   "avg_cost_per_run": 0.14876708576147818,
-   "input_tokens_30d": 12096,
-   "output_tokens_30d": 3909852,
-   "cache_read_30d": 490438117,
-   "cache_creation_30d": 28215824,
+   "cost_7d": 1.78198524,
+   "cost_30d": 18.8107613,
+   "cost_all": 265.72743842,
+   "avg_cost_per_run": 0.1487835601455767,
+   "input_tokens_30d": 12124,
+   "output_tokens_30d": 3916823,
+   "cache_read_30d": 491588532,
+   "cache_creation_30d": 28287978,
    "errors_7d": 4,
    "errors_30d": 103,
    "errors_all": 117,
    "last_run_at": "2026-12-30 11:00:07",
-   "last_run_ago": "0m ago",
-   "last_run_exit": null,
-   "in_progress": true,
+   "last_run_ago": "15m ago",
+   "last_run_exit": 0,
+   "in_progress": false,
    "daily_cost": {
     "2026-09-23": 0.0,
     "2026-09-24": 12.653152650000001,
@@ -1246,7 +1246,7 @@
     "2026-12-27": 0.15101109000000001,
     "2026-12-28": 0.47826330000000006,
     "2026-12-29": 0.40243721,
-    "2026-12-30": 0.07766585000000001
+    "2026-12-30": 0.1070891
    }
   },
   {
@@ -1257,7 +1257,7 @@
    "total_runs": 1800,
    "runs_24h": 0,
    "runs_7d": 0,
-   "runs_30d": 490,
+   "runs_30d": 489,
    "cost_7d": 0,
    "cost_30d": 119.078711645,
    "cost_all": 378.128949075,
@@ -1267,7 +1267,7 @@
    "cache_read_30d": 70805420,
    "cache_creation_30d": 12506605,
    "errors_7d": 0,
-   "errors_30d": 99,
+   "errors_30d": 98,
    "errors_all": 111,
    "last_run_at": "2026-12-21 10:05:05",
    "last_run_ago": "9d ago",
