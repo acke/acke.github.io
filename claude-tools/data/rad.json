@@ -147,6 +147,7 @@
      "claude-haiku-5-5": 0.2876
     },
     "2026-12-30": {
+     "claude-sonnet-5-5": 0.3572,
      "claude-haiku-5-5": 0.0343
     }
    },
@@ -372,7 +373,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-30 06:58",
+ "generated": "2026-12-30 07:13",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -600,7 +601,7 @@
    "errors_30d": 9,
    "errors_all": 11,
    "last_run_at": "2026-12-30 06:05:05",
-   "last_run_ago": "53m ago",
+   "last_run_ago": "1h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -715,7 +716,7 @@
    "errors_30d": 9,
    "errors_all": 10,
    "last_run_at": "2026-12-30 06:35:02",
-   "last_run_ago": "23m ago",
+   "last_run_ago": "38m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -887,7 +888,7 @@
    "errors_30d": 17,
    "errors_all": 17,
    "last_run_at": "2026-12-29 18:00:03",
-   "last_run_ago": "12h ago",
+   "last_run_ago": "13h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -1001,7 +1002,7 @@
    "errors_30d": 5,
    "errors_all": 6,
    "last_run_at": "2026-12-29 09:00:03",
-   "last_run_ago": "21h ago",
+   "last_run_ago": "22h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -1131,7 +1132,7 @@
    "total_runs": 1784,
    "runs_24h": 8,
    "runs_7d": 41,
-   "runs_30d": 566,
+   "runs_30d": 565,
    "cost_7d": 1.76810887,
    "cost_30d": 18.7036722,
    "cost_all": 265.62034932,
@@ -1141,10 +1142,10 @@
    "cache_read_30d": 489634564,
    "cache_creation_30d": 28114890,
    "errors_7d": 4,
-   "errors_30d": 108,
+   "errors_30d": 107,
    "errors_all": 117,
    "last_run_at": "2026-12-29 17:00:05",
-   "last_run_ago": "13h ago",
+   "last_run_ago": "14h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -1247,7 +1248,7 @@
    "total_runs": 1800,
    "runs_24h": 0,
    "runs_7d": 0,
-   "runs_30d": 494,
+   "runs_30d": 493,
    "cost_7d": 0,
    "cost_30d": 119.078711645,
    "cost_all": 378.128949075,
@@ -1257,7 +1258,7 @@
    "cache_read_30d": 70805420,
    "cache_creation_30d": 12506605,
    "errors_7d": 0,
-   "errors_30d": 103,
+   "errors_30d": 102,
    "errors_all": 111,
    "last_run_at": "2026-12-21 10:05:05",
    "last_run_ago": "8d ago",
