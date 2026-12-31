@@ -141,7 +141,7 @@
      "claude-sonnet-5-5": 6.3825
     },
     "2026-12-31": {
-     "claude-sonnet-5-5": 4.4951
+     "claude-sonnet-5-5": 5.6712
     }
    },
    "unpriced_tokens": {
@@ -245,6 +245,12 @@
      ""
     ],
     [
+     0.89,
+     "2026-12-31",
+     "pr-review-neo",
+     ""
+    ],
+    [
      0.84,
      "2026-12-30",
      "T",
@@ -261,12 +267,6 @@
      "2026-12-25",
      "malmo-lunch",
      ""
-    ],
-    [
-     0.59,
-     "2026-12-27",
-     "home",
-     "Selfmail digest launchd job on skipper"
     ]
    ],
    "skills": {
@@ -317,7 +317,7 @@
    }
   }
  },
- "generated": "2026-12-31 17:12",
+ "generated": "2026-12-31 17:27",
  "jobs": [],
  "top_runs": []
 }
