@@ -239,12 +239,6 @@
      ""
     ],
     [
-     1.38,
-     "2026-12-25",
-     "malmo-lunch",
-     ""
-    ],
-    [
      1.24,
      "2026-12-31",
      "pr-review-neo",
@@ -267,6 +261,12 @@
      "2026-12-27",
      "home",
      "Omanuc hostname resolution error"
+    ],
+    [
+     0.59,
+     "2026-12-27",
+     "home",
+     "Selfmail digest launchd job on skipper"
     ]
    ],
    "skills": {
@@ -317,7 +317,7 @@
    }
   }
  },
- "generated": "2026-12-31 23:46",
+ "generated": "2027-01-01 00:01",
  "jobs": [],
  "top_runs": []
 }
