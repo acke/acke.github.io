@@ -141,11 +141,11 @@
      "claude-sonnet-5-5": 6.3825
     },
     "2026-12-31": {
-     "claude-sonnet-5-5": 5.6712
+     "claude-sonnet-5-5": 6.4039
     }
    },
    "unpriced_tokens": {
-    "gemini/gemini-pro-latest": 17560190
+    "gemini/gemini-pro-latest": 2280077
    },
    "top_sessions": [
     [
@@ -239,15 +239,21 @@
      ""
     ],
     [
-     0.92,
-     "2026-12-28",
-     "scratch-2026-12-20-4e41ab",
+     1.2,
+     "2026-12-31",
+     "pr-review-neo",
      ""
     ],
     [
-     0.89,
+     1.12,
      "2026-12-31",
      "pr-review-neo",
+     ""
+    ],
+    [
+     0.92,
+     "2026-12-28",
+     "scratch-2026-12-20-4e41ab",
      ""
     ],
     [
@@ -261,12 +267,6 @@
      "2026-12-27",
      "home",
      "Omanuc hostname resolution error"
-    ],
-    [
-     0.71,
-     "2026-12-25",
-     "malmo-lunch",
-     ""
     ]
    ],
    "skills": {
@@ -317,7 +317,7 @@
    }
   }
  },
- "generated": "2026-12-31 17:27",
+ "generated": "2026-12-31 17:42",
  "jobs": [],
  "top_runs": []
 }
