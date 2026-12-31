@@ -151,7 +151,7 @@
      "claude-haiku-5-5": 0.3417
     },
     "2026-12-31": {
-     "claude-haiku-5-5": 0.018
+     "claude-haiku-5-5": 0.0332
     }
    },
    "unpriced_tokens": {},
@@ -375,7 +375,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-31 06:22",
+ "generated": "2026-12-31 06:37",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -398,7 +398,7 @@
    "errors_30d": 5,
    "errors_all": 8,
    "last_run_at": "2026-12-30 09:30:01",
-   "last_run_ago": "20h ago",
+   "last_run_ago": "21h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -605,7 +605,7 @@
    "errors_30d": 7,
    "errors_all": 11,
    "last_run_at": "2026-12-31 06:05:00",
-   "last_run_ago": "17m ago",
+   "last_run_ago": "32m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -705,23 +705,23 @@
    "tool_dir": "gym-loop",
    "schedule": "multiple times (see plist)",
    "emits_usage": true,
-   "total_runs": 408,
+   "total_runs": 409,
    "runs_24h": 2,
-   "runs_7d": 14,
+   "runs_7d": 15,
    "runs_30d": 60,
-   "cost_7d": 0.19646701,
-   "cost_30d": 0.72778299,
-   "cost_all": 32.64238599,
-   "avg_cost_per_run": 0.08000584801470588,
-   "input_tokens_30d": 322,
-   "output_tokens_30d": 45223,
-   "cache_read_30d": 7524529,
-   "cache_creation_30d": 3149470,
+   "cost_7d": 0.21158855000000001,
+   "cost_30d": 0.74290453,
+   "cost_all": 32.657507530000004,
+   "avg_cost_per_run": 0.07984720667481664,
+   "input_tokens_30d": 328,
+   "output_tokens_30d": 45853,
+   "cache_read_30d": 7674023,
+   "cache_creation_30d": 3216025,
    "errors_7d": 1,
-   "errors_30d": 8,
+   "errors_30d": 7,
    "errors_all": 10,
-   "last_run_at": "2026-12-30 18:35:03",
-   "last_run_ago": "11h ago",
+   "last_run_at": "2026-12-31 06:35:00",
+   "last_run_ago": "2m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -812,7 +812,8 @@
     "2026-12-27": 0.040183250000000004,
     "2026-12-28": 0.02756268,
     "2026-12-29": 0.03691,
-    "2026-12-30": 0.0302522
+    "2026-12-30": 0.0302522,
+    "2026-12-31": 0.015121540000000001
    }
   },
   {
