@@ -376,7 +376,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-31 18:59",
+ "generated": "2026-12-31 19:14",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -608,7 +608,7 @@
    "errors_30d": 6,
    "errors_all": 11,
    "last_run_at": "2026-12-31 18:05:05",
-   "last_run_ago": "54m ago",
+   "last_run_ago": "1h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -724,7 +724,7 @@
    "errors_30d": 6,
    "errors_all": 10,
    "last_run_at": "2026-12-31 18:35:04",
-   "last_run_ago": "24m ago",
+   "last_run_ago": "39m ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -897,7 +897,7 @@
    "errors_30d": 11,
    "errors_all": 17,
    "last_run_at": "2026-12-31 18:00:03",
-   "last_run_ago": "59m ago",
+   "last_run_ago": "1h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -1013,7 +1013,7 @@
    "errors_30d": 3,
    "errors_all": 6,
    "last_run_at": "2026-12-31 09:00:03",
-   "last_run_ago": "9h ago",
+   "last_run_ago": "10h ago",
    "last_run_exit": null,
    "in_progress": true,
    "daily_cost": {
@@ -1145,7 +1145,7 @@
    "total_runs": 1800,
    "runs_24h": 8,
    "runs_7d": 41,
-   "runs_30d": 546,
+   "runs_30d": 545,
    "cost_7d": 2.1722568900000003,
    "cost_30d": 19.69433213,
    "cost_all": 266.61100925,
@@ -1155,10 +1155,10 @@
    "cache_read_30d": 508383631,
    "cache_creation_30d": 29436718,
    "errors_7d": 4,
-   "errors_30d": 72,
+   "errors_30d": 71,
    "errors_all": 117,
    "last_run_at": "2026-12-31 17:00:03",
-   "last_run_ago": "1h ago",
+   "last_run_ago": "2h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
@@ -1263,7 +1263,7 @@
    "total_runs": 1800,
    "runs_24h": 0,
    "runs_7d": 0,
-   "runs_30d": 458,
+   "runs_30d": 457,
    "cost_7d": 0,
    "cost_30d": 119.078711645,
    "cost_all": 378.128949075,
@@ -1273,7 +1273,7 @@
    "cache_read_30d": 70805420,
    "cache_creation_30d": 12506605,
    "errors_7d": 0,
-   "errors_30d": 67,
+   "errors_30d": 66,
    "errors_all": 111,
    "last_run_at": "2026-12-21 10:05:05",
    "last_run_ago": "10d ago",
