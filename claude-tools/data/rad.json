@@ -151,8 +151,9 @@
      "claude-haiku-5-5": 0.3417
     },
     "2026-12-31": {
-     "claude-sonnet-5-5": 2.9747,
-     "claude-haiku-5-5": 0.3098
+     "claude-sonnet-5-5": 3.4886,
+     "claude-haiku-5-5": 0.3098,
+     "claude-opus-5-6": 3.5023
     }
    },
    "unpriced_tokens": {},
@@ -175,6 +176,11 @@
     [
      3.56,
      "2026-12-14",
+     "brain"
+    ],
+    [
+     3.5,
+     "2026-12-31",
      "brain"
     ],
     [
@@ -201,11 +207,6 @@
      1.32,
      "2026-12-27",
      "home"
-    ],
-    [
-     1.32,
-     "2026-12-14",
-     "knuts-ways-of-working"
     ],
     [
      1.13,
@@ -240,11 +241,6 @@
     [
      0.75,
      "2026-12-29",
-     "brain"
-    ],
-    [
-     0.71,
-     "2026-12-30",
      "brain"
     ]
    ],
@@ -376,7 +372,7 @@
   "billed": {},
   "notes": []
  },
- "generated": "2026-12-31 22:31",
+ "generated": "2026-12-31 22:46",
  "jobs": [
   {
    "label": "claude-blog-harvest",
@@ -724,7 +720,7 @@
    "errors_30d": 6,
    "errors_all": 10,
    "last_run_at": "2026-12-31 18:35:04",
-   "last_run_ago": "3h ago",
+   "last_run_ago": "4h ago",
    "last_run_exit": 0,
    "in_progress": false,
    "daily_cost": {
